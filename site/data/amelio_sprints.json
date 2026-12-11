@@ -1,0 +1,158 @@
+{
+ "rows": [
+  {
+   "sprint": "Sprint 8",
+   "debut": "2026-01-13",
+   "fin": "2026-01-26",
+   "tickets_amelio": 7
+  },
+  {
+   "sprint": "Sprint 9",
+   "debut": "2026-01-27",
+   "fin": "2026-02-09",
+   "tickets_amelio": 1
+  },
+  {
+   "sprint": "Sprint 10",
+   "debut": "2026-02-10",
+   "fin": "2026-02-23",
+   "tickets_amelio": 1
+  },
+  {
+   "sprint": "Sprint 11",
+   "debut": "2026-02-24",
+   "fin": "2026-03-09",
+   "tickets_amelio": 4
+  },
+  {
+   "sprint": "Sprint 12",
+   "debut": "2026-03-10",
+   "fin": "2026-03-23",
+   "tickets_amelio": 4
+  },
+  {
+   "sprint": "Sprint 13",
+   "debut": "2026-03-24",
+   "fin": "2026-04-06",
+   "tickets_amelio": 5
+  },
+  {
+   "sprint": "Sprint 14",
+   "debut": "2026-04-07",
+   "fin": "2026-04-20",
+   "tickets_amelio": 3
+  },
+  {
+   "sprint": "Sprint 15",
+   "debut": "2026-04-21",
+   "fin": "2026-05-04",
+   "tickets_amelio": 10
+  },
+  {
+   "sprint": "Sprint 16",
+   "debut": "2026-05-05",
+   "fin": "2026-05-18",
+   "tickets_amelio": 0
+  },
+  {
+   "sprint": "Sprint 17",
+   "debut": "2026-05-19",
+   "fin": "2026-06-01",
+   "tickets_amelio": 6
+  },
+  {
+   "sprint": "Sprint 18",
+   "debut": "2026-06-02",
+   "fin": "2026-06-15",
+   "tickets_amelio": 2
+  },
+  {
+   "sprint": "Sprint 19",
+   "debut": "2026-06-16",
+   "fin": "2026-06-29",
+   "tickets_amelio": 0
+  },
+  {
+   "sprint": "Sprint 20",
+   "debut": "2026-06-30",
+   "fin": "2026-07-13",
+   "tickets_amelio": 3
+  },
+  {
+   "sprint": "Sprint 21",
+   "debut": "2026-07-14",
+   "fin": "2026-07-27",
+   "tickets_amelio": 4
+  },
+  {
+   "sprint": "Sprint 22",
+   "debut": "2026-07-28",
+   "fin": "2026-08-10",
+   "tickets_amelio": 0
+  },
+  {
+   "sprint": "Sprint 23",
+   "debut": "2026-08-11",
+   "fin": "2026-08-24",
+   "tickets_amelio": 2
+  },
+  {
+   "sprint": "Sprint 24",
+   "debut": "2026-08-25",
+   "fin": "2026-09-07",
+   "tickets_amelio": 6
+  },
+  {
+   "sprint": "Sprint 25",
+   "debut": "2026-09-08",
+   "fin": "2026-09-21",
+   "tickets_amelio": 8
+  },
+  {
+   "sprint": "Sprint 26",
+   "debut": "2026-09-22",
+   "fin": "2026-10-05",
+   "tickets_amelio": 6
+  },
+  {
+   "sprint": "Sprint 27",
+   "debut": "2026-10-06",
+   "fin": "2026-10-19",
+   "tickets_amelio": 2
+  },
+  {
+   "sprint": "Sprint 28",
+   "debut": "2026-10-20",
+   "fin": "2026-11-02",
+   "tickets_amelio": 5
+  },
+  {
+   "sprint": "Sprint 29",
+   "debut": "2026-11-03",
+   "fin": "2026-11-16",
+   "tickets_amelio": 0
+  },
+  {
+   "sprint": "Sprint 30",
+   "debut": "2026-11-17",
+   "fin": "2026-11-30",
+   "tickets_amelio": 2
+  }
+ ],
+ "meta": [
+  {
+   "label": "amelio.py",
+   "value": "import json, sys, datetime as dt\nfrom pathlib import Path\n\nitems = json.load(open(sys.argv[1]))\niterations = json.load(open(sys.argv[2]))\nout_dir = Path(sys.argv[3])\ntoday = dt.date.fromisoformat(sys.argv[4])\nsince = dt.date.fromisoformat(sys.argv[5])\nSOURCE_CODE = Path(__file__).read_text()\nLABEL = \"Amelio Bizdev\"\n\ndef labels(it): return [l[\"name\"] for l in ((it.get(\"content\") or {}).get(\"labels\") or {}).get(\"nodes\", [])]\n\namelio = [it for it in items if it[\"type\"] == \"ISSUE\" and LABEL in labels(it)]\nrows = []\nfor it in amelio:\n    c = it[\"content\"]; status = (it.get(\"status\") or {}).get(\"name\") or \"Sans statut\"\n    closed = c.get(\"closedAt\")\n    done_since = status == \"En production\" and c[\"state\"] == \"CLOSED\" and closed and closed[:10] >= since.isoformat()\n    rows.append({\"numero\": c[\"number\"], \"titre\": c[\"title\"], \"url\": c[\"url\"], \"statut\": status,\n                 \"etat\": \"Fermé\" if c[\"state\"] == \"CLOSED\" else \"Ouvert\",\n                 \"equipe\": (it.get(\"team\") or {}).get(\"name\") or \"Sans équipe\",\n                 \"sprint\": (it.get(\"sprint\") or {}).get(\"title\") or \"Sans sprint\",\n                 \"ferme_le\": closed[:10] if closed else None, \"fait_depuis_janvier\": int(bool(done_since))})\n\ndef end(i): return dt.date.fromisoformat(i[\"startDate\"]) + dt.timedelta(days=i[\"duration\"] - 1)\nsprints = sorted([i for i in iterations[\"active\"] + iterations[\"done\"]\n                  if dt.date.fromisoformat(i[\"startDate\"]) >= since and end(i) < today], key=lambda i: i[\"startDate\"])\nper_sprint = [{\"sprint\": s[\"title\"], \"debut\": s[\"startDate\"], \"fin\": end(s).isoformat(),\n               \"tickets_amelio\": sum(1 for it in amelio if (it.get(\"sprint\") or {}).get(\"iterationId\") == s[\"id\"])} for s in sprints]\n\nmeta = [{\"label\": \"amelio.py\", \"value\": SOURCE_CODE, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Entrées\", \"value\": \"GitHub Project « Immersion Facilitée » (n°1), lu avec gh api graphql : tickets portant le label Amelio Bizdev, leur statut, leur état et leur champ Sprint\"}]\njson.dump({\"rows\": rows, \"meta\": meta + [{\"label\": \"Fait depuis janvier\", \"value\": f\"Statut « En production » et ticket fermé depuis le {since.isoformat()}\"}]},\n          open(out_dir / \"amelio_tickets.json\", \"w\"), ensure_ascii=False, indent=1)\njson.dump({\"rows\": per_sprint, \"meta\": meta + [{\"label\": \"Sprints\", \"value\": f\"Sprints commencés depuis le {since.isoformat()} et terminés au {today.isoformat()}. Un ticket compte dans le sprint indiqué dans son champ Sprint (le dernier, s'il a été reporté).\"}]},\n          open(out_dir / \"amelio_sprints.json\", \"w\"), ensure_ascii=False, indent=1)\nprint(len(rows), sum(r[\"fait_depuis_janvier\"] for r in rows), len(per_sprint), sum(p[\"tickets_amelio\"] for p in per_sprint) / len(per_sprint))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Entrées",
+   "value": "GitHub Project « Immersion Facilitée » (n°1), lu avec gh api graphql : tickets portant le label Amelio Bizdev, leur statut, leur état et leur champ Sprint"
+  },
+  {
+   "label": "Sprints",
+   "value": "Sprints commencés depuis le 2026-01-01 et terminés au 2026-12-10. Un ticket compte dans le sprint indiqué dans son champ Sprint (le dernier, s'il a été reporté)."
+  }
+ ]
+}

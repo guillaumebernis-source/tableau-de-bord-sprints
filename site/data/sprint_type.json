@@ -1,0 +1,3637 @@
+{
+ "rows": [
+  {
+   "numero": 6196,
+   "titre": "Remplacer le template Fonctionnalité par deux templates Grosse feature et Petite feature",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6196",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6000,
+   "titre": "ETQ admin IF, dans mon onglet évènements je veux remplacer le tableau Metabase V1 par un tableau dans l'app",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6000",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5965,
+   "titre": "ETQ candidat, je découvre une fiche offre réorganisée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5965",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5966,
+   "titre": "ETQ candidat, je comprends sur la nouvelle fiche offre que l'entreprise n'est temporairement plus disponible",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5966",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6180,
+   "titre": "ETQ prescripteur FT, je ne reçois plus la relance « bilan non rempli » ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6180",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 6081,
+   "titre": "Route /groupe/<slug inexistant> : loader infini au lieu d'un message d'erreur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6081",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5899,
+   "titre": "ETQ prescripteur, je vois qu’il y a des utilisateurs en attente de rattachement dans mon tableau de bord ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5899",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5043,
+   "titre": "[ETA-5553] Dans le formulaire de convention, lorsqu'aucune saisie est effectuée, la restitution des erreurs (gestion focus) n'est pas ok sur l'accessibiltité",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5043",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6002,
+   "titre": "ETQ admin IF, dans mon onglet établissements je veux remplacer le tableau Metabase V1 par un tableau dans l'app",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6002",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5560,
+   "titre": "ETQ utilisateur créateur convention, je ne veux pas voir les badges “signature en attente” sur la page de soumission",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5560",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6013,
+   "titre": "ETQ Candidat je souhaite avoir un affichage sur mobile des listings des mes conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6013",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5569,
+   "titre": "Sortir des routes du scope admin IF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5569",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6012,
+   "titre": "ETQ IF, je veux que l’archivage soit activé définitivement (suppression du feature flag)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6012",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6135,
+   "titre": "Réduire à 7 jours la conservation des vérifications d'email Emailable",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6135",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6122,
+   "titre": "Investiguer les erreurs sur GetSearchResultBySearchQuery",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6122",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 6003,
+   "titre": "ETQ admin entreprise, dans l'onglet Mes Entreprises de mon espace, quand je clique sur \"Gérer l'enteprise\" alors j'arrive sur une page dédiée sans les demandes d'accès affichées ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6003",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5227,
+   "titre": "ETQ structure d'accompagnement, je dois être fermée quand mon agence prescriptrice ferme ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5227",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6058,
+   "titre": "ETQ utilisateur i-milo, je veux comprendre comment gérer l'erreur INCORRECT_RECORD_STATUS_FOR_PMSMP",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6058",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6091,
+   "titre": "ETQ admin IF, sur la fiche d'une agence je veux remplacer le tableau Metabase V1 par un tableau dans l'app",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6091",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6060,
+   "titre": "Correctif des nouveaux templates de mail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6060",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6046,
+   "titre": "Corriger les problèmes de  CSP",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6046",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5999,
+   "titre": "ETQ admin IF, dans mon onglet conventions je veux remplacer le tableau Metabase V1 par un tableau dans l'app",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5999",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5754,
+   "titre": "Corriger les warnings \"orderBy('column asc') is deprecated\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5754",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6085,
+   "titre": "Outiller la revue de code par agent sur les standards et l'issue d'origine",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6085",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5436,
+   "titre": "Avoir un message d'erreur si le brouillon ou un modèle référence une agence fermée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5436",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6050,
+   "titre": "Mails aux agences : envoyer un mail par destinataire au lieu de la Cci (undisclosed-recipients)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6050",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5985,
+   "titre": "ETQ candidat, je découvre le parcours d'une immersion en 5 étapes sur la fiche offre",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5985",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6073,
+   "titre": "Débloquer le deploy en staging",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6073",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5941,
+   "titre": "Migrer les mails vers le nouveau template",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5941",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5749,
+   "titre": "Créer un nouveau template de mails",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5749",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5767,
+   "titre": "Mise à jour de la page groupe RAVATE",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5767",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5876,
+   "titre": "ETQ admin, je veux pouvoir administrer le bloc de promotion de l’espace candidat comme pour les autres espaces",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5876",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5474,
+   "titre": "Ajouter un test playwright de parcours de convention mini-stage",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5474",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5638,
+   "titre": "Supprimer les extraReducers s'ils contiennent de la logique back",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5638",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6042,
+   "titre": "Mise à jour des dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6042",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "securite",
+   "imprevu": 0
+  },
+  {
+   "numero": 5504,
+   "titre": "ETQ entreprise, je souhaite avoir un affichage sur mobile des listings des mes conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5504",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6029,
+   "titre": "Un signataire ne peux pas modifier une convention s'il change son propre rôle",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6029",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6006,
+   "titre": "Audit de sécurité du code avec CodeRabbit",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6006",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6023,
+   "titre": "Ajouter un skill agent pour challenger un plan ou une décision",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6023",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6009,
+   "titre": "Mauvaise redirection depuis la vue discussion en mode grille",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6009",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5704,
+   "titre": "Diffusion de convention à FT : supprimer l'indicatif international du numéro de téléphone du bénéficiaire",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5704",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5947,
+   "titre": "Ajouter wording pour l'erreur de synchro FT “Etablissement inconnu du référentiel employeur de France Travail.”",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5947",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6015,
+   "titre": "Loader infini aléatoire sur le formulaire de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6015",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5774,
+   "titre": "Pré-compléter les champs prénoms et noms du conseiller lorsqu’on initie une convention depuis son espace prescripteur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5774",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 4896,
+   "titre": "Accélérer la page « Erreurs de diffusion » pour les utilisateurs multi-agences",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4896",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5845,
+   "titre": "ETQ prescripteur, je veux mieux comprendre le comptage les conventions dans les blocs  mail  “Vos conventions d’immersion à traiter aujourd’hui “(récap’ quotidien)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5845",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 4986,
+   "titre": "ETQ candidat,je souhaite pouvoir indiquer que je clôture une candidature",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4986",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5656,
+   "titre": "MAJ Redux Toolkit",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5656",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5766,
+   "titre": "Supprimer défintivement notification Dernier rappel de signature (SIGNATORY_REMINDER)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5766",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5533,
+   "titre": "Ne plus appeler GET inclusion-connected/users pour les admin d'agence",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5533",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5992,
+   "titre": "Mettre à jour Node.js en 24.22.1 suite à la faille de sécurité d'octobre 2026",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5992",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5695,
+   "titre": "ETQ prescripteur, je souhaite mieux comprendre ce que l'on attend de moi sur la page \"Demander l'accès à des organismes\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5695",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5928,
+   "titre": "ETQ utilisateur du formulaire de convention de ministage, quand je reviens en arrière depuis le récapitulatif, je ne veux pas perdre le SIRET et la structure d'accompagnement saisis",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5928",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5613,
+   "titre": "ETQ utilisateur rattaché à une entreprise, je souhaite voir dans mon espace toutes les conventions et discussions liés à mon établissement",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5613",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5894,
+   "titre": "ETQ IF, je veux pouvoir différencier les bem-id des bouton “créer une nouvelle entreprise” et “se rattacher à une entreprise”",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5894",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5737,
+   "titre": "ETQ contact ou admin entreprise, je veux voir la liste des entreprises auxquels je suis rattaché",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5737",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5784,
+   "titre": "ETQ Admin IF je veux pouvoir spécifier à quel groupe une agence non FT appartient (création de la notion de groupe et adminstration)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5784",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5389,
+   "titre": "[archivage Lot 2] ETQ candidat,  quand je cherche une convention archivée, on me soumet le formulaire",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5389",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5545,
+   "titre": "ETQ entreprise, je veux une barre de recherche dans mon listing de conventions dans mon espace",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5545",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5817,
+   "titre": "Dans le Formulaire de candidature de mini-stage, le remplissage depuis les infos trouvées précédemment plante (questions différentes sur les deux formulaires)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5817",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5907,
+   "titre": "ETQ candidat qui répond à une candidature rejetée : le contenu du mail est vide",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5907",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5848,
+   "titre": "Ajout du assessment_hours dans la table conventions_for_couting dans DBT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5848",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5853,
+   "titre": "Fiabiliser la réplication nocturne de la base de statistiques",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5853",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5873,
+   "titre": "Corriger les défauts d'affichage relevés au point UX-dev",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5873",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5835,
+   "titre": "Réduire la concurrence de fullcheck pour stabiliser les exécutions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5835",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5860,
+   "titre": "Mise à jour des dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5860",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "securite",
+   "imprevu": 0
+  },
+  {
+   "numero": 5811,
+   "titre": "Ne pas afficher de lien vers le CV quand il n'y en a pas",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5811",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5889,
+   "titre": "ETQ candidat et entreprise, je vois deux fois l’avertissement “Seul la personne destinataire...” dans les mails d’inbound parsing",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5889",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5719,
+   "titre": "Investiguer le script SuggestEstablishmentReengagement",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5719",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5503,
+   "titre": "ETQ entreprise et candidat, sur mobile je veux un affichage standardisé de mes tableaux de discussions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5503",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5499,
+   "titre": "Alléger les lectures de conventions dans DeleteUser et le MarketingEstablishmentContactList",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5499",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5813,
+   "titre": "ETQ prescripteur/structure accompagnatrice, le champ\" représentée par\" doit être vidé en cas de renouvellement  ou après modification",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5813",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5865,
+   "titre": "Lenteur pour la chargement de l’espace entreprise ( onglet convention)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5865",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5828,
+   "titre": "Lors d’un renouvellement de convention, la date de soumission de la convention renouvelée ne doit pas être identique à celle de la convention initiale",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5828",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5413,
+   "titre": "ETQ ENT je ne souhaite pas devoir saisir si mon entreprise est membre de la communauté “Les entreprises s’engagent”",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5413",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5693,
+   "titre": "ETQ candidat, je veux pouvoir filtrer les pages groupes de la même manière que la recherche classique",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5693",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5785,
+   "titre": "ETQ prescripteur, je veux voir dans ma fiche le nom du groupe auquel j’appartiens sans pouvoir modifier cette info",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5785",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelio_bizdev",
+   "imprevu": 1
+  },
+  {
+   "numero": 4359,
+   "titre": "ETQ entreprise ou prescripteur, je veux savoir qui a complété le bilan",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4359",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5123,
+   "titre": "[archivage Lot 2] - ETQ utilisateur qui accède directement à une convention archivée, on m'indique le formulaire (accès direct)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5123",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5863,
+   "titre": "ETQ utilisateur du formulaire de convention, quand le numéro de ma rue n’est pas valide je veux avoir message clair lorsque l'erreur est affichée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5863",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5847,
+   "titre": "Ajout du last_message_sender entreprise et bénéficiaire dans DBT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5847",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5826,
+   "titre": "Modification du mail de signature de la convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5826",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5807,
+   "titre": "Analyse du tbd de suivi des délais des étapes d’une conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5807",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5528,
+   "titre": "ETQ utilisateur, je veux une page mon compte universelle",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5528",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5743,
+   "titre": "Retirer les sous-menus \"Notifications\" et \"Backoffice\" dans le menu header en prod uniquement pour garder uniquement Admin",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5743",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5524,
+   "titre": "ETQ Entreprise, je veux accéder aux informations saisies par le candidat dans la candidature dans mon mail etablisement_mer_instructions_par_mail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5524",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5587,
+   "titre": "ETQ entreprise, je ne veux pas recevoir de notification si j’ai supprimé mon établissement - Cas nominal (MER, utilisateurs)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5587",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5806,
+   "titre": "Migrer les tableaux view_conventions_errored et broadcast_feedbacks sur  metabase V2",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5806",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5816,
+   "titre": "ETQ utilisateur, je souhaite avoir l’heure limite de validitée mentionnée dans l’objet du mail avec le lien de connexion",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5816",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5597,
+   "titre": "ETQ entreprise, je veux que mon nom d’enseigne, lorsqu’il est renseigné, soit utilisé dans les mails",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5597",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5809,
+   "titre": "Savoir si les bilans d'immersion sont remplis par l'entreprise ou par le prescripteur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5809",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5786,
+   "titre": "ETQ prescripteur, j’ai une erreur 403 dans mes organismes (bug en staging seulement)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5786",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4250,
+   "titre": "ETQ entreprise, je veux que mon tableau des conventions soient dans l'application (et non metabase) - étape 1 listing",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4250",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5770,
+   "titre": "Ajouter un bem-id sur le bandeau pour accéder aux pages groupes sur la page de recherche",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5770",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5501,
+   "titre": "ETQ candidat et entreprise, je veux que les messages soit ordonné de façon plus logique (chronologique) dans un bloc dédié",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5501",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5429,
+   "titre": "En tant qu'utilisateur de discussions, j'ai les boutons d'actions qui conviennent en fonction du statut de la discussion",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5429",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5728,
+   "titre": "ETQ prescripteur, je veux pouvoir sélectionner plusieurs statuts de bilan",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5728",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5823,
+   "titre": "ETQ candidat, le titre de mon espace est « Mon espace candidat »",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5823",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5185,
+   "titre": "ETQ utilisateur lorsque que je modifie une information sur une convention validée, je veux savoir dans le feedback que la synchronisation a été relancée ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5185",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5735,
+   "titre": "ETQ bénéficiaire, je veux pouvoir rechercher une convention par son ID de convention ou son ID de brouillon",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5735",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5381,
+   "titre": "ETQ conseiller, dans mon tableau des conventions, je veux pouvoir identifier des conventions dont je suis le valideur mais pas nécessairement le conseiller référent",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5381",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 4405,
+   "titre": "ETQ prescripteur ou admin IF, quand je transforme un brouillon en convention, je veux pouvoir trouver ma convention en cherchant l'id de brouillon",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4405",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5583,
+   "titre": "Suspendre temporairement la notification Dernier rappel de signature (SIGNATORY_REMINDER)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5583",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5778,
+   "titre": "One to one 22/09/26 Clarifier le formulaire de candidature et l'affichage des conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5778",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5496,
+   "titre": "ETQ utilisateur, quand je reçois le mail du brouillon  l’id du brouillon est bien affiché dans le mail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5496",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5662,
+   "titre": "Faire l'état des lieux des liens magiques restant dans l'application pour voir s'il serait possible de les supprimer à terme",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5662",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5722,
+   "titre": "Investiguer double synchro i-milo",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5722",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5514,
+   "titre": "Déplacer toArchivedConventionRequestEntity dans PgArchivedConventionRequestRepository",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5514",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5681,
+   "titre": "Interroger le code d’Immersion Facile depuis GitHub",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5681",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 4592,
+   "titre": "Corriger le timeout de réplication de la base prod vers nightly",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4592",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5730,
+   "titre": "Revoir les règles concernant les assertions de type pour les agents",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5730",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 4836,
+   "titre": "Ajout d'un cache Redis pour les recherches SIRET via l'Annuaire des Entreprises",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4836",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5605,
+   "titre": "ETQ entreprise, je veux voir mes demandes d'accès en attente dans mon onglet Mes établissements",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5605",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5756,
+   "titre": "Sur la page de recherche, je ne peux pas sélectionner un métier en base de liste car le bandeau pour l’accès aux pages groupes est cliquable",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5756",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5588,
+   "titre": "ETQ entreprise, je ne veux pas recevoir des notifications si j’ai supprimé mon établissement - Cas des establisment_leads",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5588",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5054,
+   "titre": "[ETA-5574] Restitution termes anglophones - \"Immersion Facilitée\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5054",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5708,
+   "titre": "Le planning simple ou complexe ne permet pas de choisir le dernier jours de l'immersion si on ne touche pas à la date de début",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5708",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5694,
+   "titre": "Metabase v2 - ajout de données dans la table convention for counting",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5694",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 1
+  },
+  {
+   "numero": 5764,
+   "titre": "Création de la page Celio",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5764",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5622,
+   "titre": "Typescript 7",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5622",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5309,
+   "titre": "ETQ prescripteur, je veux un label \"non concernée\" dans la colonne bilan lorsqu'il n'y a pas lieu d'afficher un bilan ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5309",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5777,
+   "titre": "Gérer l’affichage des erreurs des synchronisation lors d’un transfert de convention en fonction du partenaire ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5777",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5819,
+   "titre": "Suppression d'utilisateur inactif : ne pas transférer le rôle establishment-admin à un utilisateur en attente de validation",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5819",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5780,
+   "titre": "[Investigation] - Cas du transfert d’une convention d’une structure accompagnatrice de type Autres liées à FT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5780",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5473,
+   "titre": "Supprimer les review app + env dev",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5473",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5738,
+   "titre": "Mise à jour des dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5738",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 5525,
+   "titre": "Mettre au propre les bem-_id des pages de connexions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5525",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5677,
+   "titre": "ETQ 'V. Flament et L. Macquet, je n'ai plus accès à aucune agence FT, CD et Cap Emploi",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5677",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5713,
+   "titre": "ETQ prescripteur, je veux pouvoir filtrer les données le TDB de \"pilotage de mes entreprises\" par rapport au lieu d'immersion",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5713",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5632,
+   "titre": "ETQ utilisateur, je veux avoir une vue responsive du tableau de bord des conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5632",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 1
+  },
+  {
+   "numero": 5428,
+   "titre": "ETQ Entreprise, je veux accéder aux informations saisies par le candidat dans la candidature dans mon espace",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5428",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5354,
+   "titre": "Supprimer les tables ft_connect_users et conventions__ft_connect_users",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5354",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5557,
+   "titre": "Modification et réactivation du job des fermetures des agences non FT et non CEP sans convention depuis 6 mois",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5557",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5582,
+   "titre": "Envoyer le mail \"convention validée\" (conventions à 2 étapes) uniquement aux utilisateurs de la structure d'accompagnement & Supprimer pour les autres",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5582",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5122,
+   "titre": "[archivage Lot 2] ETQ prescripteur quand je cherche une convention archivée, on me soumet le formulaire",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5122",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5581,
+   "titre": "Fusionner les mails Nouvelle convention + Convention signée + Envoie Convention en mail quotidien",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5581",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5174,
+   "titre": "ETQ prescripteur et admin IF, je ne dois pas pouvoir modifier le tuteur d'une convention annulée, refusée ou obsolète",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5174",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5689,
+   "titre": "ETQ employeur actuel, je ne dois pas pouvoir relancer le tuteur pour la complétion du bilan",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5689",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5751,
+   "titre": "[Roll back ] ETQ signataire d'une convention  je veux recevoir un lien magique quand je reçois une relance par SMS",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5751",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5399,
+   "titre": "Le type du formulaire de bilan doit refletter la logique métier",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5399",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5665,
+   "titre": "Perte des filtres et rayon bloqué à 10 km après retour sur la recherche",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5665",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5427,
+   "titre": "ETQ candidat, je dois répondre à des questions supplémentaires obligatoires afin de motiver ma candidatures",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5427",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5419,
+   "titre": "ETQ entreprise et candidat, je veux accéder à l’ensemble des grands comptes référencés par IF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5419",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5733,
+   "titre": " Création de la page Groupe Futuroscope",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5733",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5606,
+   "titre": "ETQ entreprise, je veux avoir un bouton pour me rattacher à une entreprise dans mon onglet Mes établissements",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5606",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5668,
+   "titre": "Le filtre de localisation affiché n'est pas pris en compte après modification du métier",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5668",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5700,
+   "titre": "Corriger le défilement horizontal des tableaux et l’affichage des erreurs de téléphone",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5700",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5212,
+   "titre": "[FT Connect] Avoir une seule url de redirection sur les connexions en succès",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5212",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5539,
+   "titre": "ETQ entreprise, je veux que le nom d’enseigne renseigné dans le formulaire de convention soit affiché sur le document de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5539",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5594,
+   "titre": "ETQ agence qui n'a pas conventionné, alors je suis prévenue 3 mois avant ma fermeture automatique pour inactivité",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5594",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5731,
+   "titre": "Le mail de relance par téléphone pour le candidat n'est jamais envoyé",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5731",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5329,
+   "titre": "ETQ candidat, je veux avoir des prévisualisations des offres sur la carte plus lisible et complètes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5329",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5644,
+   "titre": "Aligner l’affichage de l’erreur de synchro en page de pilotage avec la liste « Conventions à vérifier »",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5644",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5453,
+   "titre": "ETQ représentant légal d'un bénéficiaire, je souhaite pouvoir accéder à la page de pilotage depuis mes mails (sans lien magique)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5453",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5690,
+   "titre": "ETQ prescripteur, je souhaite avoir un ordre logique pour les onglets de mon espace",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5690",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5663,
+   "titre": "Remplacer les liens JWT dans les emails de relance",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5663",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5660,
+   "titre": "ETQ représentant légal, je souhaite voir les actions auxquelles j'ai le droit sur le pilotage de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5660",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5659,
+   "titre": "ETQ employeur actuel, je souhaite voir les actions auxquelles j'ai le droit sur le pilotage de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5659",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5454,
+   "titre": "ETQ employeur actuel, je souhaite pouvoir accéder à la page de pilotage depuis mes mails (sans lien magique)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5454",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5452,
+   "titre": "ETQ candidat, je souhaite que les mails redirigent vers la page de pilotage plutôt que vers des pages liées au JWT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5452",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5607,
+   "titre": "ETQ prescripteur je veux avoir un bouton pour me rattacher à un organisme dans mon onglet Mes organismes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5607",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5437,
+   "titre": "[ETA-5567] Sur le formulaire de convention, le fieldset legend est manquant Label non lié au composant - “Immersion Facilitée”",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5437",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5540,
+   "titre": "ETQ entreprise, je veux que le nom d’enseigne renseigné dans le formulaire de convention soit affiché sur le bilan",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5540",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5608,
+   "titre": "ETQ prescripteur, je veux voir mes demandes de rattachement en attente dans mon onglet Mes organismes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5608",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5051,
+   "titre": "[ETA-5567] Dans le formulaire de convention, vérifier tous les labels non lié au composant et corriger si besoin",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5051",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5657,
+   "titre": "Améliorer les perfs des tests Playwright",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5657",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5654,
+   "titre": "Mise à jour des dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5654",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 5623,
+   "titre": "Mise à jour Biome + règle custom \"prefer-short-arrow-method\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5623",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5639,
+   "titre": "Pull requests report (1/09/2026 16:29)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5639",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5666,
+   "titre": "Mauvaise redirection vers tous les terrains après un clic sur « Rechercher sur La Bonne Boîte »",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5666",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5664,
+   "titre": "Débordement du texte dans le champ de recherche métier / activité",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5664",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5667,
+   "titre": "Erreur de redirection vers La Bonne Boîte lorsque peu de résultats sont disponibles",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5667",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4993,
+   "titre": "ETQ entreprise, je veux que mon nom d'enseigne soit affiché dans le formulaire de convention et la page de pilotage de la convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4993",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5505,
+   "titre": "retirer getUserIdsWithNoActiveConvention de convention queries",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5505",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 4602,
+   "titre": "ETQ IF, je veux savoir lorsqu'une convention a été initiée à partir d'un modèle",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4602",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5250,
+   "titre": "ETQ admin IF, je veux pouvoir marquer certaines adresses e-mails (génériques) pour éviter qu’elle soit supprimée dans le cadre de l’AIPD",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5250",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5495,
+   "titre": "ETQ admin IF, je veux avoir dans metabase le conventionDraftId disponible afin de suivre les conventions créées à partir des brouillons",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5495",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5328,
+   "titre": "Mise à jour scalingo",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5328",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5457,
+   "titre": "ADR - Maj charte des devs",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5457",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5456,
+   "titre": "Supprimer la methode deleteOldClosedAgenciesWithoutConventions du repo d'agence",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5456",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5595,
+   "titre": "One to One UX / Dev 25/08",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5595",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5535,
+   "titre": "[investigation] - Une entreprise accueillante fermée ne doit pas remonté dans le moteur de recherche",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5535",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5318,
+   "titre": "ETQ entreprise associée à une convention en cours mais non référencée,  je dois être informée que mon établissement a été bannie",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5318",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5603,
+   "titre": "ETQ utilisateur, je veux une page de connexion responsive sur mobile",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5603",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5053,
+   "titre": "[ETA-5570] Restitution datepicker - Formulaire demande immersion - \"Immersion Facilitée\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5053",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5462,
+   "titre": "ETQ Candidat & entreprise, je veux avoir une meilleure compréhension des statuts de ma discussion et de l'urgence des actions que je dois réaliser ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5462",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5378,
+   "titre": "ETQ entreprise et bénéficiaire, sur MOBILE je veux voir le mode de contact sur les candidatures afin de mieux gérer mon suivi + Revue UI",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5378",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5575,
+   "titre": "Mise à jour des dépendances - source dependabot",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5575",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "securite",
+   "imprevu": 0
+  },
+  {
+   "numero": 5327,
+   "titre": "ETQ candidat, je veux avoir un historique sur ma pagination de recherche",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5327",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5542,
+   "titre": "ETQ utilisateur, je veux que mes filtres précédents soient conservés quand je fais un retour arrière dans mon navigateur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5542",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5543,
+   "titre": "Erreur contact inexistant lors de la mise en relation avec des entreprise qui sont en mode contact by phone ou in person",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5543",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4478,
+   "titre": "ETQ candidat, je souhaite distinguer sur la carte (map) les entreprises actuellement indisponibles de celles disponibles",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4478",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5599,
+   "titre": "ETQ utilisateur connecté, je ne vois plus mes modèles de conventions sur mon espace connecté",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5599",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5376,
+   "titre": "ETQ prescripteur, dans les tâches à traiter \"Conventions à vérifier\", je veux une barre de recherche et davantage d'infos sur les cartes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5376",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5536,
+   "titre": "Le mail envoyé en cas de convention devenu obsolète comporte un statut non-compréhensibles par l'utilisateur  (ex : “IN REVIEW”)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5536",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5321,
+   "titre": "ETQ Prescripteur, je ne veux pas voir les conventions non pré-validées par la structure d’accompagnement mon tableau de bord",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5321",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5375,
+   "titre": "ETQ prescripteur, dans les tâches à traiter \"relances Bilans\", je veux une barre de recherche et davantage d'infos sur les bilans à traiter",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5375",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5332,
+   "titre": "Amélioration de la présentation et de la gestion des données FT-connectées à la duplication et partage de brouillon ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5332",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5055,
+   "titre": "[ETA-5582] Visibilité focus combobox volets 4 et 5 formulaire demande immersion - \"Immersion Facilitée\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5055",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 4685,
+   "titre": "ETQ utilisateur entreprise, je veux voir que les actions auxquelles j'ai le droit lorsque j'initie une convention depuis mon espace",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4685",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5620,
+   "titre": "ETQ prescripteur et tuteur, je reçois trop de mails de relance de bilan",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5620",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5541,
+   "titre": "Le lien “Référencer mon organisme” dans le footer doit rediriger vers l’espace prescripteur > onglet Mes organismes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5541",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5013,
+   "titre": "ETQ admin d'une agence, je souhaite avoir dans mon tableau de bord prescripteurs, un résumé des demandes de rattachements en attente",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5013",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5497,
+   "titre": "ETQ structure non référencée, je veux un assistant (tally) pour m'aider à suivre les bonnes étapes du référencement dans le parcours d’inscription",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5497",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5096,
+   "titre": "ETQ bizdev, je voudrais retirer le blocage lors du référencement de structure avec le même type+adresse",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5096",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5248,
+   "titre": "[archivage Lot 2] ETQ Admin IF je veux pouvoir gérer les demandes de remise à dispo des conventions archivées  (traiter ou refuser)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5248",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5568,
+   "titre": "Réparer le pnpm back migrate up",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5568",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 4620,
+   "titre": "GetSiretIfNotAlreadySaved - Erreurs quand l'entreprise existe déjà",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4620",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5361,
+   "titre": "GetSearchResultBySearchQuery - à passer en non transactionnel",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5361",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5340,
+   "titre": "Retirer IdToken du front",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5340",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5242,
+   "titre": "ETQ utilisateur, je veux pouvoir me connecter à “Mon compte” via une page de connexion unique",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5242",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5295,
+   "titre": "Renommer agencyKind.pole-emploi par agencyKind.france-travail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5295",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5570,
+   "titre": "Ne plus afficher dans les conventions à vérifier les conventions annulées, rejetées ou obsolètes jamais créées chez France Travail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5570",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5561,
+   "titre": "ETQ entreprise, quand j’initie une convention, je peux initier une convention depuis un établissement banni",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5561",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5567,
+   "titre": "Problème de mise à jour du listing d'utilisateurs (admin > édition d'agence)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5567",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5451,
+   "titre": "ETQ candidat, je souhaite pouvoir signer le bilan et voir le bilan complété et signé depuis ma page de pilotage",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5451",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5450,
+   "titre": "ETQ candidat, je veux avoir accès dans le front aux fonctionnalités existantes sur la convention via JWT (hors signature de convention et gestion du bilan)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5450",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5491,
+   "titre": "ETQ candidat je veux pouvoir signer la convention en accédant à la page de pilotage de la convention depuis mon espace candidat",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5491",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 4871,
+   "titre": "ETQ Chambre consulaire (mini stage), je ne dois pouvoir accéder aux modèles",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4871",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5121,
+   "titre": "[archivage Lot 2] ETQ Admin IF je veux pouvoir visualiser les demandes de remise à dispo des conventions archivées",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5121",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5526,
+   "titre": "Sortir la recherche d’organismes du périmètre admin",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5526",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5492,
+   "titre": "Fix du script SuggestEstablishmentReengagementsScript",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5492",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5442,
+   "titre": "Création de page groupe Altriane",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5442",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5430,
+   "titre": "Création de la page groupe France Travail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5430",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5392,
+   "titre": "ETQ entreprise, je veux comprendre sur l'accueil entreprise que la première tuile dirige vers le formulaire de référencement et non de convention (wording)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5392",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5384,
+   "titre": "ETQ IF, j’ai besoin d’accéder aux informations des offres dans metabase",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5384",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5362,
+   "titre": "Notification slack KO si release trop longue",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5362",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5423,
+   "titre": "Dashboard metabase intégré des candidatures de l'espace entreprise KO",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5423",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5478,
+   "titre": "Drainer les logs des cron dans datadog",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5478",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5218,
+   "titre": "Supprimer legacyFrontRoutes",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5218",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5229,
+   "titre": "Dans le cas où les infos du représentant légal ne sont pas complétés, l'erreur affichée n'est pas correcte",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5229",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5518,
+   "titre": "Tech Uniformiser le calcul des rôles connectés sur une convention via getConventionManageAllowedRoles",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5518",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 4316,
+   "titre": "ETQ bénéficiaire d'un formulaire de mini-stage, je ne dois pas pouvoir modifier la localisation de l'immersion (hors France)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4316",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5490,
+   "titre": "ETQ candidat, je veux que le back me permette de faire toutes les actions effectuées aujourd’hui via le JWT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5490",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5211,
+   "titre": "[FT Connect] Renommer le provider peConnect -> ftConnect",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5211",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5117,
+   "titre": "Maj / Suppression Storybook",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5117",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 4988,
+   "titre": "Enlever les \"as\" du convention schema",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4988",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5477,
+   "titre": "Mise à jour des dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5477",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "securite",
+   "imprevu": 0
+  },
+  {
+   "numero": 5302,
+   "titre": "Suppression du champ matchRange dans AppellationMatchDto",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5302",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5420,
+   "titre": "Eviter le double clic pour la connexion par mail pour l'accès Entreprise et Prescripteur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5420",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5164,
+   "titre": "ETQ prescripteur, dans les tâches à traiter \"relances Bilans,  je veux pouvoir filtrer les bilans à signer (à compléter/ à signer)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5164",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5396,
+   "titre": "Refactor convention queries - (getPaginatedConventionsForAgencyUser)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5396",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5315,
+   "titre": "Test double - AgencyRepository",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5315",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5475,
+   "titre": "Ne plus conserver les informations d’un brouillon après avoir quitté le formulaire",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5475",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 1
+  },
+  {
+   "numero": 5352,
+   "titre": "Formulaire convention - Bloquer des champs si FT Connecté",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5352",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5395,
+   "titre": "Refactor convention queries - (getConventionById)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5395",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5317,
+   "titre": "ETQ prescripteur quand je me détache d’un organisme, je veux un scroll focus sur le haut de page pour bien voir le feedback",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5317",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 4477,
+   "titre": "ETQ candidat, je souhaite mieux identifier les filtres qui sont actifs (par défaut ou non)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4477",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5466,
+   "titre": "Les workflow ne se lancent pas quand une PR passe de \"Draft\" à \"Ready for Review\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5466",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5471,
+   "titre": "Fiabiliser le suivi des traitements automatiques du soir",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5471",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5292,
+   "titre": "Retirer la fonctionnalité de version pour le contenu de déclaration d'accessibilité",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5292",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5209,
+   "titre": "Fix retry des envois de mail depuis SaveNotificationsBatchAndRelatedEvent",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5209",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 4517,
+   "titre": "Lancer les tests de charge depuis Github",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4517",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5464,
+   "titre": "Mise à jour de AGENTS.md",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5464",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5397,
+   "titre": "Refactor convention queries - (getConventionsByScope)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5397",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5115,
+   "titre": "Migration Github vers une organisation indépendante",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5115",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5440,
+   "titre": "Bug sur l'affichage des infos de contact sur candidature",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5440",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5366,
+   "titre": "ETQ entreprise, je ne m'attends pas à recevoir une relance de bilan pour une convention annulée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5366",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5410,
+   "titre": "Maj Dépendances",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5410",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 5434,
+   "titre": "Investigation d'Albert API",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5434",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5407,
+   "titre": "Bouton « Pré-remplir la convention » disparu après acceptation d'une candidature (espace établissement)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5407",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4874,
+   "titre": "ETQ candidat,  je veux un statut \"à relancer\" pour mieux gérer mes candidatures",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4874",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 4361,
+   "titre": "Suppression/archivage des anciennes discussion - il reste des discussions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4361",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5175,
+   "titre": "ETQ candidat, je veux voir la liste de mes conventions afin de suivre l'avancement de mes immersions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5175",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5431,
+   "titre": "ETQ prescripteur, quand chacune des relances a été faite il y a moins de 24h, alors j’ai la date de chaque dernière relance",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5431",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5214,
+   "titre": "[FT Connect] Fix les test de HttpFtConnectGateway.manual.test.ts",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5214",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5479,
+   "titre": "ETQ Beneficiaire, quand je créé une convention avec FT Connect et que j'ai un numéro de tel de DOM/ROM alors j'ai une erreur lors de l'affichage du brouillon",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5479",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4892,
+   "titre": "[archivage Lot 2] - ETQ utilisateur lié à une convention,  je peux faire une demande afin de récupérer une convention archivée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4892",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5405,
+   "titre": "Mise à jour des dépendences",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5405",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 5324,
+   "titre": "ETQ prescripteur FT, je veux voir les nouvelles instructions en cas d’erreur de synchro (mise à jour du mapping)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5324",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5412,
+   "titre": "Ajouter les indexes sur les convention ID et sur les sms Kind dans la table sms notifications",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5412",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5400,
+   "titre": "ETQ prescripteur, je peux transférer la convention à n'importe quelle agence (même si FT Connect)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5400",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5326,
+   "titre": "Resynchroniser toutes les conventions FT en erreur HTML",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5326",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5367,
+   "titre": "ETQ admin IF, je veux pouvoir fermer une agence sans transférer ses conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5367",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5350,
+   "titre": "MAJ pnpm 10.32.1 > 11.13.1",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5350",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 4733,
+   "titre": "Changer le token de l'api insee",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4733",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5086,
+   "titre": "ETQ tuteur, quand je remplis le bilan dont toutes les heures n’ont pas été effectuées, je veux pouvoir mieux comprendre comment indiquer la date de fin et les heures manquées",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5086",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5357,
+   "titre": "usecasebuilder",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5357",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5014,
+   "titre": "ETQ utilisateur demandant un rattachement à une agence, je souhaite recevoir un mail d'accusé de réception de ma demande et avoir le nom et le prénom des admins de l'agence ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5014",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5365,
+   "titre": "ETQ conseiller FT, je lis bien l'intitulé de l'erreur tel que libellé par IF dans la modale d'alerte avant validation",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5365",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5386,
+   "titre": "Suspendre la règle de fermeture des agences non FT temporairement",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5386",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5369,
+   "titre": "Etq Utilisateur je ne veux pas pouvoir que le formulaire soit pré remplis avec une adresse invalide",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5369",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5141,
+   "titre": "Supprimer les infos liées à l'utilisateur FT Connecté de l'url du formulaire de convention (partie 2 - front)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5141",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5330,
+   "titre": "Mettre à jour les pages  mentions légales et polltique de confidentialité afin de mentionner FT comme DPO",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5330",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5370,
+   "titre": "Fix du script de correction des numéros de téléphone",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5370",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5379,
+   "titre": "Arrêt des checks de CI sur les PR en brouillon",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5379",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5116,
+   "titre": "ETQ entreprise et bénéficiaire,  je veux voir le mode de contact sur les candidatures afin de mieux gérer mon suivi  + Revue UI",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5116",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5247,
+   "titre": "Supprimer prénom, nom et mail de l’URL de connexion par mail",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5247",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5279,
+   "titre": "ADR - Retour de fonction SHOULD explicite",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5279",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5278,
+   "titre": "ADR - Commentaires code TODOs",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5278",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5285,
+   "titre": "ADR - Tests doubles des Adapters",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5285",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5264,
+   "titre": "Forcer le refresh du front suite à une release",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5264",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5083,
+   "titre": "Maj LibPhoneNumber",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5083",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5206,
+   "titre": "CI - Ajouter une notif en cas de déploiement staging raté",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5206",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5373,
+   "titre": "ETQ utilisateur faisant une demande de convention, je suis questionné sur la facilité d'utilisation et sur mon taux de recommandation (NPS)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5373",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5019,
+   "titre": "ETQ candidat, je veux pouvoir mieux utiliser les filtres d'activité dans la page de résultat",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5019",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5303,
+   "titre": "Bug sur l'autocomplete des adresses de la fiche entreprise",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5303",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5339,
+   "titre": "ETQ candidat, quand j’envoie une candidature, celle-ci est directement au statut “Répondu” au lieu d’être au statut Envoyée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5339",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4146,
+   "titre": "ETQ candidat, je veux savoir le nb de candidatures moyen pour avoir une réponse (info caduque et retirée)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4146",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5220,
+   "titre": "ETQ candidat, je ne veux voir que des résultats de ville dans mon search select de Villes de la page de résultats ( et pas des régions ou département)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5220",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5289,
+   "titre": "Investiguer et régler les incohérences sur le mode de contact (candidature entreprise)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5289",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5333,
+   "titre": "Régulariser des convention qui ont des données FT Connect par erreur suite à duplication",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5333",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 4186,
+   "titre": "ETQ Conseiller, je veux une alerte avant de valider une convention en erreur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4186",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5252,
+   "titre": "Cloturer ou rejeter les agences sans valideurs ni admin d'agence plutôt que les mettre en attente de validation needsReview",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5252",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 5021,
+   "titre": "ETQ que conseiller, je ne souhaite plus recevoir les notifications liées à une convention transférée à une agence hors FT (cas d'un candidat FT connecté)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5021",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5098,
+   "titre": "ETQ admin IF, je souhaite gérer l'activation/rejet d'une agence à un seul endroit avec le bon envoi de notifications",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5098",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5299,
+   "titre": "Script MarkOldConventionAsDeprecated - ne fonctionne pas",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5299",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4555,
+   "titre": "ETQ IF (bizdev) Je veux stocker le code NAF de l'entreprise à la création de la convention - ETAPE 2 : mise à jour historique",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4555",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5300,
+   "titre": "Script CloseInactiveAgenciesWithoutRecentConventions - ne fonctionne pas",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5300",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 4460,
+   "titre": "Harmoniser les boutons de la modale \"Rediffuser dans votre applicatif\" avec le reste de l'application",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4460",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5118,
+   "titre": "ETQ prescripteur je souhaite connaître la date de dernière diffusion (mail et SMS) quand je fais la relance afin de ne pas spammer les utilisateurs",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5118",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 3118,
+   "titre": "[investigation] - ETQ entreprise, je ne veux recevoir aucune notification si j'ai supprimé mon établissement",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/3118",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 4520,
+   "titre": "Supprimer effectivement l'accès à adminer",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/4520",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6125,
+   "titre": "Accélérer et fiabiliser les tests du fullcheck",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6125",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6121,
+   "titre": "Ajout de l’info ambassadeur au niveau agency users",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6121",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 6114,
+   "titre": "Améliorer les perfs du fullcheck (tsc back)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6114",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 6001,
+   "titre": "ETQ admin IF, dans mon onglet Agences je veux remplacer le tableau Metabase V1 par un tableau dans l'app",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6001",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6119,
+   "titre": "Rétablir l'affichage de la page « Erreurs de diffusion » pour les utilisateurs multi-agences",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6119",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6087,
+   "titre": "Les numéros de téléphone d'outre-mer sont refusés dans plusieurs formulaires",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6087",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5268,
+   "titre": "Rename getAdminToken",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5268",
+   "sprint": "Sprint 22",
+   "debut_sprint": "2026-07-28",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5360,
+   "titre": "Bug sur la fermeture automatique des agences inactives",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5360",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5301,
+   "titre": "Script DeleteNotifications - ne fonctionne pas",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5301",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5377,
+   "titre": "Fournir une clé API à Hello Charly",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5377",
+   "sprint": "Sprint 21",
+   "debut_sprint": "2026-07-14",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5446,
+   "titre": "Migrer les autres repos IF sur l'orga IF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5446",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5508,
+   "titre": "Alignement du badge des tâches et mise à jour du mail « nouvelle convention » pour le bouton Relancer",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5508",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5511,
+   "titre": "Update Metabase",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5511",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "securite",
+   "imprevu": 0
+  },
+  {
+   "numero": 5513,
+   "titre": "ETQ FT, je veux que la synchro des conventions soient temporairement arrêtées et qu’elles puissent être reprises",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5513",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5516,
+   "titre": "Déplacer le usecase MarkOldConventionAsDeprecated",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5516",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5548,
+   "titre": "Mise à jour de shared-routes et de zod pour supporter les standard schema (pas de zod 4 pour l'instant)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5548",
+   "sprint": "Sprint 23",
+   "debut_sprint": "2026-08-11",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5585,
+   "titre": "ETQ que structure inactive fermée automatiquement via le script, je comprends que c’est le compte prescripteur uniquement (amélioration du mail existant)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5585",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5596,
+   "titre": "ETQ qu'administrateur d'une agence, je ne dois pas pouvoir modifier une agence fermée ou rejetée",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5596",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5642,
+   "titre": "Remplacer ts-node par tsx avant la migration TypeScript 7",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5642",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5648,
+   "titre": "ETQ prescripteur, je veux que mon tableau des conventions soit trié par date de soumission de la convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5648",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5649,
+   "titre": "ETQ structure d'accompagnement, je ne dois pas pouvoir choisir les SIAE comme prescripteur référent",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5649",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5650,
+   "titre": "Mettre à jour le lien pour les responsables de structure dans l'email \"Agence activée\"",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5650",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5671,
+   "titre": "Problème de déploiement en staging",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5671",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5674,
+   "titre": "Supprimer le rattachement automatique de 2 users viewer à toutes les agences du scope FT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5674",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 5672,
+   "titre": "Fiabiliser le déploiement du backend après la migration TypeScript 7",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5672",
+   "sprint": "Sprint 25",
+   "debut_sprint": "2026-09-08",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5732,
+   "titre": "Nettoyer le DiscussionManageContent",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5732",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5744,
+   "titre": "Modification de la configuration du consentement de piano (optout)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5744",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5593,
+   "titre": "ETQ bizdev et prescripteur, je veux changer le statut des agences rejected en closed si elles ont des conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5593",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5771,
+   "titre": "Retirer le tag role:valideur pour le mail VALIDATED_CONVENTION_FINAL_CONFIRMATION (Convention - Finale validée)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5771",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5768,
+   "titre": "Ignorer proprement l’agent non configuré et raccourcir ses réponses",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5768",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5781,
+   "titre": "One to one 22/09/26 Clarifier le formulaire de candidature et l'affichage des conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5781",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5796,
+   "titre": "Modif Politique de confidentialité pour le pixel de tracking dans nos mails marketing",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5796",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5800,
+   "titre": "ETQ candidat/entreprise de mini stage, aucun bouton d’action n’est dispo sur ma candidature",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5800",
+   "sprint": "Sprint 26",
+   "debut_sprint": "2026-09-22",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5827,
+   "titre": "ETQ utilisateur je veux un fil d’ariane clair pour comprendre où je me situe entre espace et compte",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5827",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5834,
+   "titre": "Qualifier la hausse des erreurs GetConvention depuis la suppression des liens magiques de signature",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5834",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5830,
+   "titre": "Centraliser l'affichage du fil d'Ariane dans le layout",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5830",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5840,
+   "titre": "Corriger les fautes dans le README",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5840",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5618,
+   "titre": "Rendre le dépôt progressivement découvrable par les agents IA",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5618",
+   "sprint": "Sprint 24",
+   "debut_sprint": "2026-08-25",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5897,
+   "titre": "Ajouter un moteur de recherche dans le sélecteur d'entreprises - Espace ENT ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5897",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5901,
+   "titre": "Affichage de l'emploi du temps de la convention (récap) n'affiche pas le dernier jour",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5901",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5902,
+   "titre": "Coquille - correction du wording alertant d’une protection anti-spam",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5902",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5904,
+   "titre": "Rajouter le matching OGR / Secteur rome et NAF / secteur NAF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5904",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5909,
+   "titre": "Affichage du form NPS pour les admins IF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5909",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 1
+  },
+  {
+   "numero": 5910,
+   "titre": "Disponibilité non cochée sur la fiche entreprise après la fin d'une période d'indisponibilité",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5910",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5912,
+   "titre": "Impossible d'enregistrer un modèle de convention quand le type de structure « Toutes » est sélectionné",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5912",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6103,
+   "titre": "Mise en visibilité de la ressource Entreprises",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6103",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelio_bizdev",
+   "imprevu": 0
+  },
+  {
+   "numero": 5922,
+   "titre": "ETQ acteurs de la convention, je veux recevoir des  SMS de relance moins anxiogènes (phishing) et plus rassurants",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5922",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5927,
+   "titre": "ETQ utilisateur, quand je reçois un mail avec un CTA vers une page exigeant la connexion, mon mail est pré-rempli  afin d’éviter les typos ou erreurs ",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5927",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5929,
+   "titre": "ETQ utilisateur du formulaire de convention sur écran\" étroit\", je veux pouvoir scroller jusqu'en bas pour voir toutes les erreurs ou sections sans qu'elles soient masquées par les boutons d'action",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5929",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5932,
+   "titre": "Rattacher automatiquement au projet les issues créées lors de la préparation d'une PR par l'agent",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5932",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5935,
+   "titre": "Rappatrier le POC de MCP dans le repo IF",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5935",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5936,
+   "titre": "Changer le mdp de francetravail.io sur la prod",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5936",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5943,
+   "titre": "Corriger l’alignement de la barre de recherche de convention dans l’espace entreprise",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5943",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5948,
+   "titre": "[en staging] ETQ prescripteur, je ne vois pas mes conventions dans mon onglet convention de mon espace",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5948",
+   "sprint": "Sprint 27",
+   "debut_sprint": "2026-10-06",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5951,
+   "titre": "Bloquer le push quand trop de PRs sont en attente de review",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5951",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5959,
+   "titre": "ETQ admin entreprise, je veux pouvoir identifier facilement les entreprises que je gère de celles dont je suis contact",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5959",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 5963,
+   "titre": "Maj deps",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5963",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 5964,
+   "titre": "One to one UX/DEV - 21/10/2026",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5964",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 5867,
+   "titre": "Être alerté si un secret apparaît dans les logs des workflows GitHub",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5867",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5983,
+   "titre": "Ajouter le tri par colonne au composant Table du React DSFR",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5983",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 5991,
+   "titre": "Alimenter le champ “groupe d’appartenance” en one-shot pour les agences non FT",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5991",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 6018,
+   "titre": "Durcir les vérifications d'authentification sur les actions de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6018",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "securite",
+   "imprevu": 1
+  },
+  {
+   "numero": 6030,
+   "titre": "En tant que IF, je veux pouvoir mesurer le NPS par device",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6030",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6052,
+   "titre": "One to One UX/DEV - 03/11/2026",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6052",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6036,
+   "titre": "Pouvoir compter les conventions par groupe d'agence",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6036",
+   "sprint": "Sprint 28",
+   "debut_sprint": "2026-10-20",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 6041,
+   "titre": "Création de la page groupe Primever",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6041",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6048,
+   "titre": "Retirer 16 adresses de la whitelist mails du staging",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6048",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6049,
+   "titre": "Mail « structure mise en attente » (AGENCY_HAS_BEEN_PUT_ON_HOLD) envoyé sans objet",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6049",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 5954,
+   "titre": "[archivage Lot 2] ETQ utilisateur connecté, je vois le label Archivée dans mes listings de conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5954",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6054,
+   "titre": "Les conseillers et valideurs n'utilisent plus de lien magique de convention",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6054",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "amelioration_continue",
+   "imprevu": 1
+  },
+  {
+   "numero": 6065,
+   "titre": "Trouver un moyen d'uniformiser les annonces de PR",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6065",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 5748,
+   "titre": "Uniformiser les noms dans les emails",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/5748",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6078,
+   "titre": "Mettre à jour le diagramme d'architecture applicative",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6078",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 6090,
+   "titre": "ETQ que candidat je veux pouvoir accéder à une offre non-scolaire sur les pages de groupe",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6090",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "bug",
+   "imprevu": 1
+  },
+  {
+   "numero": 6096,
+   "titre": "ETQ qu'entreprise, j'aimerais mettre à jour mon contact par téléphone",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6096",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6104,
+   "titre": "Filtrer les agences par groupe dans Metabase",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6104",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6117,
+   "titre": "ETQ admin IF, je veux voir 10 conventions par page dans les tableaux de conventions",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6117",
+   "sprint": "Sprint 29",
+   "debut_sprint": "2026-11-03",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6133,
+   "titre": "Fusionner les statuts « À faire dans l'itération » et « Prêt à développer » dans le processus de l'équipe",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6133",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6138,
+   "titre": "One to One UX-Dev 17/11/2026",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6138",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "amelioration_continue",
+   "imprevu": 0
+  },
+  {
+   "numero": 6139,
+   "titre": "Investigation conventions absentes des fichier csv",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6139",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 0
+  },
+  {
+   "numero": 6153,
+   "titre": "ETQ admin IF je veux voir les demandes de rattachement dans la liste des agences d'un user",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6153",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "bug",
+   "imprevu": 0
+  },
+  {
+   "numero": 6158,
+   "titre": "Connexion France Travail : éviter les blocages quand le retour de connexion arrive deux fois",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6158",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6167,
+   "titre": "ADR - Co-signature des commits par l'IA",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6167",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 1
+  },
+  {
+   "numero": 6169,
+   "titre": "Test du parcours de convention en échec selon le jour d'exécution de la CI",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6169",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6171,
+   "titre": "Fiabiliser et accélérer la copie nocturne de la base de statistiques",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6171",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  },
+  {
+   "numero": 6175,
+   "titre": "Impossible d'initier une convention depuis le tableau de bord prescripteur",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6175",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "bug",
+   "imprevu": 1
+  },
+  {
+   "numero": 6199,
+   "titre": "ETQ admin IF, dans le tableau des conventions, colonne établissement,  je vois le nom d'enseigne plutôt que la raison sociale",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6199",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "roadmap",
+   "imprevu": 1
+  },
+  {
+   "numero": 6203,
+   "titre": "Piano : mesurer les changements de page de la SPA (taux de rebond surestimé)",
+   "url": "https://github.com/Immersion-Facilitee/immersion-facile/issues/6203",
+   "sprint": "Sprint 30",
+   "debut_sprint": "2026-11-17",
+   "categorie": "tech",
+   "imprevu": 0
+  }
+ ],
+ "meta": [
+  {
+   "label": "sprint_type.py",
+   "value": "import json, sys, datetime as dt\nfrom pathlib import Path\n\nitems = json.load(open(sys.argv[1]))\niterations = json.load(open(sys.argv[2]))\nepics = json.load(open(sys.argv[3]))\nout_dir = Path(sys.argv[4])\ntoday = dt.date.fromisoformat(sys.argv[5])\nSPRINT_COUNT = 10\nSOURCE_CODE = Path(__file__).read_text()\n\nac_epics = {e[\"number\"] for e in epics if \"amélioration continue\" in (e.get(\"title\") or \"\").casefold()}\n\ndef classify(c):\n    labels = {l[\"name\"] for l in (c.get(\"labels\") or {}).get(\"nodes\", [])}\n    itype = (c.get(\"issueType\") or {}).get(\"name\") or \"\"\n    parent = (c.get(\"parent\") or {}).get(\"number\")\n    if itype == \"Security\": return \"securite\"\n    if \"TECH\" in labels: return \"tech\"\n    if \"Amelio Bizdev\" in labels: return \"amelio_bizdev\"\n    if parent in ac_epics: return \"amelioration_continue\"\n    if itype in (\"Feature\", \"Task\"): return \"roadmap\"\n    if itype == \"Bug\": return \"bug\"\n    return \"autre\"\n\ndef end(i): return dt.date.fromisoformat(i[\"startDate\"]) + dt.timedelta(days=i[\"duration\"] - 1)\ndone = sorted([i for i in iterations[\"active\"] + iterations[\"done\"] if end(i) < today], key=lambda i: i[\"startDate\"])[-SPRINT_COUNT:]\nby_id = {i[\"id\"]: i for i in done}\n\nrows = []\nfor it in items:\n    sp = it.get(\"sprint\")\n    if not sp or sp[\"iterationId\"] not in by_id or it[\"type\"] != \"ISSUE\": continue\n    c = it[\"content\"]\n    labels = {l[\"name\"] for l in (c.get(\"labels\") or {}).get(\"nodes\", [])}\n    rows.append({\"numero\": c[\"number\"], \"titre\": c[\"title\"], \"url\": c[\"url\"], \"sprint\": sp[\"title\"],\n                 \"debut_sprint\": sp[\"startDate\"], \"categorie\": classify(c), \"imprevu\": int(\"INTRUSION\" in labels)})\n\nmeta = [{\"label\": \"sprint_type.py\", \"value\": SOURCE_CODE, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Entrées\", \"value\": \"GitHub Project « Immersion Facilitée » (n°1) : tickets, type, labels, ticket parent et champ Sprint ; projet « IF Epics » (n°2) : epics dont le titre contient « amélioration continue »\"},\n        {\"label\": \"Sprints\", \"value\": f\"Les {SPRINT_COUNT} derniers sprints terminés au {today.isoformat()} : {done[0]['title']} à {done[-1]['title']}\"},\n        {\"label\": \"Classement\", \"value\": \"Une seule catégorie par ticket, dans cet ordre : type Security → sécurité ; label TECH → tech ; label Amelio Bizdev → amelio_bizdev ; parent = epic Amélioration continue → amelioration_continue ; type Feature ou Task → roadmap ; type Bug → bug ; sinon autre. Même règle que po-tools-IF/Agents/repartition_tickets_sprints.py\"},\n        {\"label\": \"Epics Amélioration continue\", \"value\": \", \".join(f\"#{n}\" for n in sorted(ac_epics))}]\njson.dump({\"rows\": rows, \"meta\": meta}, open(out_dir / \"sprint_type.json\", \"w\"), ensure_ascii=False, indent=1)\nfrom collections import Counter\ncnt = Counter(r[\"categorie\"] for r in rows); n = len(rows)\nprint(done[0][\"title\"], \"→\", done[-1][\"title\"], n, \"tickets\")\nfor k, v in cnt.most_common(): print(f\"  {k}: {v} ({100*v/n:.1f}%) {v/len(done):.1f}/sprint\")\nprint(\"  imprevus:\", sum(r[\"imprevu\"] for r in rows))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Entrées",
+   "value": "GitHub Project « Immersion Facilitée » (n°1) : tickets, type, labels, ticket parent et champ Sprint ; projet « IF Epics » (n°2) : epics dont le titre contient « amélioration continue »"
+  },
+  {
+   "label": "Sprints",
+   "value": "Les 10 derniers sprints terminés au 2026-12-10 : Sprint 21 à Sprint 30"
+  },
+  {
+   "label": "Classement",
+   "value": "Une seule catégorie par ticket, dans cet ordre : type Security → sécurité ; label TECH → tech ; label Amelio Bizdev → amelio_bizdev ; parent = epic Amélioration continue → amelioration_continue ; type Feature ou Task → roadmap ; type Bug → bug ; sinon autre. Même règle que po-tools-IF/Agents/repartition_tickets_sprints.py"
+  },
+  {
+   "label": "Epics Amélioration continue",
+   "value": "#4452, #4727, #5151, #5288, #5896, #6279"
+  }
+ ]
+}

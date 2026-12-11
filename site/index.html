@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord des sprints · Immersion Facilitée</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="shim.js"></script>
+<style>
+  :root {
+    --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-anthropic-serif: Georgia, "Times New Roman", serif;
+    --color-fg: #1f1e1d; --color-fg-muted: #6b6a66; --color-bg: #faf9f5; --color-panel: #ffffff;
+    --color-border-line: #e4e2da; --color-bad: #c0392b;
+    --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 16px; --cds-gap-xl: 28px;
+    --cds-pad-sm: 6px; --cds-pad-md: 10px; --cds-pad-lg: 16px; --cds-radius: 8px;
+    --cds-font-size-title: 30px; --cds-font-size-heading: 20px; --cds-font-size-body: 15px; --cds-font-size-caption: 12.5px;
+    --cds-font-weight-medium: 600;
+    --cds-text-secondary: #6b6a66; --cds-chart-axis: #c9c7bf; --cds-chart-grid: #ecebe5; --cds-chart-reference: #8a8984;
+    --cds-surface-popover: #ffffff; --cds-border: #e4e2da; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-fg: #ecebe6; --color-fg-muted: #a5a39c; --color-bg: #1d1c1a; --color-panel: #262523;
+      --color-border-line: #3a3936; --cds-text-secondary: #a5a39c; --cds-chart-axis: #55534e; --cds-chart-grid: #33322f;
+      --cds-chart-reference: #8f8d86; --cds-surface-popover: #2c2b28; --cds-border: #3a3936;
+    }
+  }
+  html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
+  #dash-root { max-width: 1200px; margin: 0 auto; padding: clamp(16px, 4vw, 40px); }
+  .dash-skeleton { min-height: 1.2em; border-radius: 4px; background: color-mix(in srgb, var(--color-fg) 8%, transparent); }
+  .sd-maj { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+
+  .sd { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .sd h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .sd h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .sd h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .sd-lede { margin: var(--cds-gap-sm) 0 0; color: var(--color-fg-muted); max-width: 70ch; }
+  .sd-lede b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .sd-section { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .sd-section-head p { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sd-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--cds-gap-md); }
+  .sd-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .sd-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .sd-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); min-height: 1.2em; }
+  .sd-tile-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); }
+  .sd-tile-sub span { font-variant-numeric: tabular-nums; }
+  .sd-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--cds-gap-lg); }
+  .sd-chart-card { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .sd-chart-card p.sd-note { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .sd-chart { position: relative; min-height: 260px; width: 100%; }
+  .sd-chart svg { display: block; width: 100%; overflow: visible; }
+  .sd-chart .tick text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .sd-chart .domain { stroke: var(--cds-chart-axis); }
+  .sd-chart .tick line { stroke: var(--cds-chart-grid); }
+  .sd-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; padding: 0; list-style: none; }
+  .sd-legend li { display: inline-flex; align-items: center; gap: 6px; }
+  .sd-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .sd-sw-line { width: 14px; height: 0; border-top: 2px solid; border-radius: 0; }
+  .sd-sw-line.sd-sw-dashed { width: 16px; border-top-style: dashed; }
+  .sd-sw-dash { width: 14px; height: 0; border-top: 2px dashed var(--cds-chart-reference); border-radius: 0; }
+  .sd-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; }
+  .sd-tip strong { display: block; margin-bottom: 2px; }
+  .sd-tip span { color: var(--cds-text-secondary); }
+  .sd-table-wrap { overflow-x: auto; }
+  .sd-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .sd-table th, .sd-table td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .sd-table th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+  .sd-table th:first-child, .sd-table td:first-child { text-align: left; }
+  .sd-table tr.sd-total td { font-weight: var(--cds-font-weight-medium); border-bottom: none; }
+  .sd-table td.sd-left, .sd-table th.sd-left { text-align: left; }
+  .sd-table td.sd-wrap { white-space: normal; min-width: 220px; }
+  .sd-table a { color: inherit; }
+  .sd-zero { color: var(--color-fg-muted); opacity: .5; }
+  .sd-heat { border-radius: 4px; display: inline-block; min-width: 2.2em; text-align: center; padding: 1px 4px; }
+  .sd-tickets { max-height: 520px; overflow: auto; }
+  .sd-tickets thead th { position: sticky; top: 0; background: var(--color-panel); }
+  .sd-chip { display: inline-block; padding: 0 6px; border-radius: 999px; border: 1px solid var(--color-border-line); margin-right: 4px; }
+  .sd-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .sd details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .sd details summary { cursor: pointer; color: var(--color-fg); }
+  .sd details dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--cds-gap-xs) var(--cds-gap-md); margin: var(--cds-gap-md) 0 0; }
+  .sd details dt { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .sd details dd { margin: 0; }
+  @media (max-width: 520px) { .sd details dl { grid-template-columns: 1fr; } }
+  .sd-tabs { display: flex; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); margin-top: var(--cds-gap-md); overflow-x: auto; }
+  .sd-tab { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: var(--cds-pad-sm) var(--cds-pad-md); font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg-muted); cursor: pointer; white-space: nowrap; }
+  .sd-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .sd-tab:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .sd-panel { display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+  .sd-panel[hidden] { display: none; }
+  .sd-panel > .sd-lede { margin: 0; }
+  @media print { .sd-tabs { display: none; } #onglet-historique, #onglet-amelio, #onglet-annee { break-before: page; } }
+  .st-board { --st-green: #34c759; background: color-mix(in srgb, var(--st-green) 9%, var(--color-bg)); border: 1px solid color-mix(in srgb, var(--st-green) 30%, var(--color-border-line)); border-radius: 14px; padding: clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .st-title { font-family: var(--font-anthropic-sans); font-weight: 700; font-size: clamp(22px, 3.2vw, 38px); line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+  .st-sub { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 80ch; }
+  .st-sub b { font-variant-numeric: tabular-nums; }
+  .st-zone { container-type: inline-size; border: 2px dashed color-mix(in srgb, var(--st-green) 60%, transparent); background: color-mix(in srgb, var(--st-green) 7%, transparent); border-radius: 10px; padding: clamp(14px, 3vw, 30px); margin-top: var(--cds-gap-md); }
+  .st-zone h3 { font-size: clamp(18px, 2.2vw, 26px); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xl); }
+  .st-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: clamp(24px, 6vw, 110px); row-gap: clamp(14px, 2.4vw, 28px); align-items: center; }
+  .st-card { grid-column: 1; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 18px 24px 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .st-head { font-size: 17px; font-weight: var(--cds-font-weight-medium); }
+  .st-head b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .st-track { position: relative; height: 12px; border-radius: 999px; background: color-mix(in srgb, var(--color-fg) 10%, transparent); }
+  .st-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: var(--st-c); min-width: 6px; }
+  .st-goal { position: absolute; top: -4px; bottom: -4px; border-left: 2px solid var(--color-fg); border-right: 2px solid var(--color-fg); border-radius: 2px; background: color-mix(in srgb, var(--color-fg) 10%, transparent); min-width: 0; }
+  .st-goal.st-point { border-right: none; background: none; }
+  .st-meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .st-branch { grid-column: 2; grid-row: 1 / span 3; align-self: center; position: relative; display: flex; flex-direction: column; gap: 16px; padding-left: 64px; }
+  .st-branch::before { content: ""; position: absolute; left: calc(-1 * clamp(24px, 6vw, 110px)); width: calc(clamp(24px, 6vw, 110px) + 28px); top: 50%; border-top: 2px solid var(--st-arrow, var(--color-fg-muted)); }
+  .st-branch::after { content: ""; position: absolute; left: 28px; top: 40px; bottom: 40px; border-left: 2px solid var(--color-fg-muted); border-radius: 12px; }
+  .st-src { position: relative; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 14px 20px; min-height: 80px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+  .st-src::before { content: ""; position: absolute; left: -36px; width: 30px; top: 50%; border-top: 2px solid var(--color-fg-muted); }
+  .st-src::after { content: ""; position: absolute; left: -12px; top: calc(50% - 6px); width: 9px; height: 9px; border-top: 2px solid var(--color-fg-muted); border-right: 2px solid var(--color-fg-muted); transform: rotate(45deg); }
+  .st-src-name { font-size: 17px; font-weight: var(--cds-font-weight-medium); }
+  .st-src-name b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .st-src-from { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .st-foot { margin: var(--cds-gap-lg) 0 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  @container (max-width: 680px) {
+    .st-layout { grid-template-columns: minmax(0, 1fr); }
+    .st-branch { grid-column: 1; grid-row: auto; padding-left: 44px; }
+    .st-branch::before { display: none; }
+    .st-branch::after { left: 12px; top: -14px; }
+    .st-src::before { left: -32px; width: 26px; }
+  }
+</style>
+</head>
+<body>
+<div id="dash-root">
+<div class="sd" lang="fr">
+  <header id="titre">
+    <h1>Tableau de bord des sprints</h1>
+    <p class="sd-maj" id="maj"></p>
+    <nav class="sd-tabs" role="tablist" aria-label="Onglets">
+      <button type="button" class="sd-tab" role="tab" id="tab-sprints" data-tab="onglet-sprints" aria-controls="onglet-sprints" aria-selected="true">Sprint Actuel</button>
+      <button type="button" class="sd-tab" role="tab" id="tab-historique" data-tab="onglet-historique" aria-controls="onglet-historique" aria-selected="false" tabindex="-1">Historique Sprints</button>
+      <button type="button" class="sd-tab" role="tab" id="tab-amelio" data-tab="onglet-amelio" aria-controls="onglet-amelio" aria-selected="false" tabindex="-1">Focus Amelio Bizdev</button>
+      <button type="button" class="sd-tab" role="tab" id="tab-annee" data-tab="onglet-annee" aria-controls="onglet-annee" aria-selected="false" tabindex="-1">Année en cours</button>
+    </nav>
+  </header>
+
+  <div class="sd-panel" id="onglet-sprints" role="tabpanel" aria-labelledby="tab-sprints">
+    <p class="sd-lede"><b data-draw="kpiText" data-kpi="sprint" data-source="kpis">—</b> (<span data-draw="sprintDates">—</span>) : <b data-draw="kpiText" data-kpi="faits" data-source="kpis">—</b> tickets faits sur <b data-draw="kpiText" data-kpi="tickets" data-source="kpis">—</b>, dont <b data-draw="kpiText" data-kpi="ajoutes_en_cours" data-source="kpis">—</b> ajoutés après le lancement. Sur les 5 derniers sprints, l'équipe a fini en moyenne <b data-draw="kpiText" data-kpi="moyenne_faits" data-source="moyenne_historique">—</b> tickets par sprint.</p>
+
+  <section class="sd-section" id="sprint-en-cours">
+    <div class="sd-section-head">
+      <h2>Sprint en cours</h2>
+      <p>Tickets du projet GitHub « Immersion Facilitée » rattachés au sprint en cours.</p>
+    </div>
+
+    <div class="sd-tiles" id="indicateurs">
+      <div class="sd-card" id="tuile-tickets">
+        <div class="sd-tile-label">Tickets dans le sprint</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="tickets" data-source="kpis"></div>
+        <div class="sd-tile-sub"><span data-draw="kpiText" data-kpi="au_lancement" data-source="kpis">—</span> au lancement</div>
+      </div>
+      <div class="sd-card" id="tuile-faits">
+        <div class="sd-tile-label">Faits</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="faits" data-source="kpis"></div>
+        <div class="sd-tile-sub"><span data-draw="kpiText" data-kpi="restants" data-source="kpis">—</span> restants</div>
+      </div>
+      <div class="sd-card" id="tuile-sprint-goal">
+        <div class="sd-tile-label">Sprint goal</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="sprint_goal" data-source="kpis"></div>
+        <div class="sd-tile-sub"><span data-draw="kpiText" data-kpi="sprint_goal_faits" data-source="kpis">—</span> faits</div>
+      </div>
+      <div class="sd-card" id="tuile-intrusions">
+        <div class="sd-tile-label">Intrusions</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="intrusions" data-source="kpis"></div>
+        <div class="sd-tile-sub">label INTRUSION</div>
+      </div>
+      <div class="sd-card" id="tuile-bugs">
+        <div class="sd-tile-label">Bugs</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="bugs" data-source="kpis"></div>
+        <div class="sd-tile-sub">type Bug</div>
+      </div>
+      <div class="sd-card" id="tuile-bonus">
+        <div class="sd-tile-label">Bonus</div>
+        <div class="sd-tile-value dash-skeleton" data-draw="kpi" data-kpi="bonus" data-source="kpis"></div>
+        <div class="sd-tile-sub">label BONUS</div>
+      </div>
+    </div>
+
+    <div class="sd-card sd-chart-card" id="burndown">
+      <h3>Burndown du sprint</h3>
+      <ul class="sd-legend">
+        <li><span class="sd-sw sd-sw-line" data-swatch="0"></span>Tickets restants</li>
+        <li><span class="sd-sw sd-sw-line" data-swatch="1"></span>Périmètre du sprint</li>
+        <li><span class="sd-sw sd-sw-dash"></span>Idéal depuis le lancement</li>
+      </ul>
+      <div class="sd-chart" data-draw="burndown"></div>
+      <p class="sd-note">Un ticket compte dans le périmètre dès le jour où il entre dans le sprint, et sort des restants le jour où il passe « En production ».</p>
+    </div>
+
+    <div class="sd-card sd-chart-card" id="statuts-par-equipe">
+      <h3>Tickets par statut et par équipe</h3>
+      <div class="sd-table-wrap">
+        <table class="sd-table">
+          <thead><tr>
+            <th>Statut</th>
+            <th>Convention</th>
+            <th>Recherche</th>
+            <th>Convention / Recherche</th>
+            <th>Total</th>
+          </tr></thead>
+          <tbody data-draw="statusTable"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <details class="sd-card" id="liste-tickets">
+      <summary>Liste des tickets du sprint</summary>
+      <div class="sd-table-wrap sd-tickets">
+        <table class="sd-table">
+          <thead><tr>
+            <th>#</th>
+            <th class="sd-left">Titre</th>
+            <th class="sd-left">Statut</th>
+            <th class="sd-left">Équipe</th>
+            <th class="sd-left">Type</th>
+            <th class="sd-left">Labels</th>
+            <th class="sd-left">Entré dans le sprint</th>
+          </tr></thead>
+          <tbody data-draw="ticketTable"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+  </div>
+
+  <div class="sd-panel" id="onglet-historique" role="tabpanel" aria-labelledby="tab-historique" hidden>
+  <section class="sd-section" id="historique">
+    <div class="sd-section-head">
+      <h2>Historique des 5 derniers sprints</h2>
+      <p>Sprints terminés, du plus ancien au plus récent.</p>
+    </div>
+
+    <div class="sd-grid2">
+      <div class="sd-card sd-chart-card" id="faits-par-equipe">
+        <h3>Tickets faits par sprint et par équipe</h3>
+        <ul class="sd-legend">
+          <li><span class="sd-sw" data-swatch="0"></span>Convention</li>
+          <li><span class="sd-sw" data-swatch="1"></span>Recherche</li>
+          <li><span class="sd-sw" data-swatch="2"></span>Convention / Recherche</li>
+        </ul>
+        <div class="sd-chart" data-draw="doneByTeam"></div>
+      </div>
+      <div class="sd-card sd-chart-card" id="lancement-vs-en-cours">
+        <h3>Tickets ajoutés au lancement et en cours de sprint</h3>
+        <ul class="sd-legend">
+          <li><span class="sd-sw" data-swatch="0"></span>Au lancement</li>
+          <li><span class="sd-sw" data-swatch="3"></span>Ajoutés en cours de sprint</li>
+          <li><span class="sd-sw sd-sw-line sd-sw-dashed" data-swatch="0"></span>Moyenne au lancement</li>
+          <li><span class="sd-sw sd-sw-line sd-sw-dashed" data-swatch="3"></span>Moyenne en cours de sprint</li>
+        </ul>
+        <div class="sd-chart" data-draw="launchVsAdded"></div>
+      </div>
+    </div>
+
+    <div class="sd-card sd-chart-card" id="tableau-historique">
+      <h3>Détail par sprint et par équipe</h3>
+      <div class="sd-table-wrap">
+        <table class="sd-table">
+          <thead><tr>
+            <th>Sprint</th>
+            <th class="sd-left">Équipe</th>
+            <th>Tickets</th>
+            <th>Faits</th>
+            <th>Au lancement</th>
+            <th>Ajoutés en cours</th>
+          </tr></thead>
+          <tbody data-draw="historyTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="sd-card" id="definitions">
+    <summary>Définitions et limites</summary>
+    <dl>
+      <dt>Fait</dt><dd>Ticket au statut « En production » ou « Monitoring Déploiement ».</dd>
+      <dt>Intrusion, Sprint goal, Bonus</dt><dd>Tickets portant le label INTRUSION, Sprint Goal ou BONUS.</dd>
+      <dt>Bug</dt><dd>Ticket dont le type GitHub est Bug.</dd>
+      <dt>Ajouté au lancement</dt><dd>Ticket déjà présent dans le projet à la fin du premier jour du sprint, et sur lequel aucun label INTRUSION ou BONUS n'a été posé après ce jour. GitHub ne garde pas la date des changements de sprint : cette règle s'appuie sur l'historique du ticket (ajout au projet, pose des labels).</dd>
+      <dt>Ajouté en cours de sprint</dt><dd>Tous les autres tickets du sprint : créés ou ajoutés au projet après le premier jour, ou marqués INTRUSION ou BONUS en cours de sprint.</dd>
+      <dt>Historique</dt><dd>Un ticket non terminé puis reporté porte le sprint suivant : il n'est compté que dans le sprint où il a fini.</dd>
+    </dl>
+  </details>
+  </div>
+
+  <div class="sd-panel" id="onglet-amelio" role="tabpanel" aria-labelledby="tab-amelio" hidden>
+    <p class="sd-lede">Depuis janvier, chaque sprint compte en moyenne <b data-draw="amelioText" data-kpi="moyenne_par_sprint" data-source="amelio_kpis">—</b> tickets Amelio Bizdev, et <b data-draw="amelioText" data-kpi="faits_depuis_janvier" data-source="amelio_kpis">—</b> ont été mis en production et fermés.</p>
+
+    <section class="sd-section" id="amelio-indicateurs">
+      <div class="sd-section-head">
+        <h2>Amelio Bizdev</h2>
+        <p>Uniquement les tickets du projet portant le label Amelio Bizdev.</p>
+      </div>
+      <div class="sd-tiles">
+        <div class="sd-card" id="tuile-amelio-moyenne">
+          <div class="sd-tile-label">Moyenne par sprint depuis janvier</div>
+          <div class="sd-tile-value dash-skeleton" data-draw="amelioKpi" data-kpi="moyenne_par_sprint" data-source="amelio_kpis"></div>
+          <div class="sd-tile-sub">sur <span data-draw="amelioText" data-kpi="nb_sprints" data-source="amelio_kpis">—</span> sprints terminés</div>
+        </div>
+        <div class="sd-card" id="tuile-amelio-faits">
+          <div class="sd-tile-label">Faits depuis janvier</div>
+          <div class="sd-tile-value dash-skeleton" data-draw="amelioKpi" data-kpi="faits_depuis_janvier" data-source="amelio_kpis"></div>
+          <div class="sd-tile-sub">en production et fermés</div>
+        </div>
+        <div class="sd-card" id="tuile-amelio-total">
+          <div class="sd-tile-label">Tickets Amelio Bizdev</div>
+          <div class="sd-tile-value dash-skeleton" data-draw="amelioKpi" data-kpi="total" data-source="amelio_kpis"></div>
+          <div class="sd-tile-sub"><span data-draw="amelioText" data-kpi="ouverts" data-source="amelio_kpis">—</span> encore ouverts</div>
+        </div>
+      </div>
+
+      <div class="sd-grid2">
+        <div class="sd-card sd-chart-card" id="amelio-par-statut">
+          <h3>Tickets Amelio Bizdev par statut</h3>
+          <div class="sd-chart" data-draw="amelioStatus"></div>
+          <p class="sd-note">Tous les tickets portant le label, quel que soit leur sprint.</p>
+        </div>
+        <div class="sd-card sd-chart-card" id="amelio-par-sprint">
+          <h3>Tickets Amelio Bizdev par sprint depuis janvier</h3>
+          <ul class="sd-legend">
+            <li><span class="sd-sw" data-swatch="0"></span>Tickets du sprint</li>
+            <li><span class="sd-sw sd-sw-dash"></span>Moyenne</li>
+          </ul>
+          <div class="sd-chart" data-draw="amelioSprints"></div>
+        </div>
+      </div>
+
+      <details class="sd-card" id="amelio-liste">
+        <summary>Liste des tickets Amelio Bizdev</summary>
+        <div class="sd-table-wrap sd-tickets">
+          <table class="sd-table">
+            <thead><tr>
+              <th>#</th>
+              <th class="sd-left">Titre</th>
+              <th class="sd-left">Statut</th>
+              <th class="sd-left">État</th>
+              <th class="sd-left">Sprint</th>
+              <th class="sd-left">Fermé le</th>
+            </tr></thead>
+            <tbody data-draw="amelioTable"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <details class="sd-card" id="amelio-definitions">
+      <summary>Définitions</summary>
+      <dl>
+        <dt>Moyenne par sprint</dt><dd>Nombre de tickets Amelio Bizdev rattachés aux sprints commencés depuis le 1er janvier et terminés, divisé par le nombre de ces sprints. Un ticket reporté compte dans le dernier sprint de son champ Sprint.</dd>
+        <dt>Fait depuis janvier</dt><dd>Ticket au statut « En production » et fermé depuis le 1er janvier.</dd>
+      </dl>
+    </details>
+  </div>
+
+  <div class="sd-panel" id="onglet-annee" role="tabpanel" aria-labelledby="tab-annee" hidden>
+    <section class="st-board" id="sprint-type-temps">
+      <h2 class="st-title">Où passe le temps de l'équipe dans un sprint type ?</h2>
+      <p class="st-sub">Même période que ci-dessous, mais chaque ticket est pondéré par un coefficient d'effort selon son type, pour estimer la part du temps de l'équipe plutôt que la part des tickets. Coefficients : Roadmap <b data-draw="stCoefText" data-cat="roadmap">—</b> · Amélioration continue <b data-draw="stCoefText" data-cat="amelioration_continue">—</b> · Tâches Tech <b data-draw="stCoefText" data-cat="tech">—</b> · Bugs <b data-draw="stCoefText" data-cat="bug">—</b> · Sécurité <b data-draw="stCoefText" data-cat="securite">—</b>. Le repère sur chaque barre marque la cible de la politique de remplissage.</p>
+
+      <div class="st-zone">
+        <h3>Répartition estimée du temps par type de ticket</h3>
+        <div class="st-layout">
+          <div class="st-card" id="st-t-roadmap" style="--st-c: #5ed17a">
+            <div class="st-head">Roadmap — <b data-draw="stPct" data-cat="roadmap" data-source="sprint_type_temps">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="roadmap" data-source="sprint_type_temps"></div>
+            <div class="st-meta">coef. <span data-draw="stCoefText" data-cat="roadmap">—</span> · ≈ <span data-draw="stPer" data-cat="roadmap" data-source="sprint_type_temps">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="roadmap" data-source="sprint_type_temps">—</span></div>
+          </div>
+          <div class="st-card" id="st-t-amelioration-continue" style="--st-c: #3aa6f2">
+            <div class="st-head">Amélioration continue — <b data-draw="stPct" data-cat="amelioration_continue" data-source="sprint_type_temps">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="amelioration_continue" data-source="sprint_type_temps"></div>
+            <div class="st-meta">coef. <span data-draw="stCoefText" data-cat="amelioration_continue">—</span> · ≈ <span data-draw="stPer" data-cat="amelioration_continue" data-source="sprint_type_temps">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="amelioration_continue" data-source="sprint_type_temps">—</span></div>
+          </div>
+          <div class="st-branch" id="st-t-sources">
+            <div class="st-src" id="st-t-src-amelio">
+              <div class="st-src-name">Amélio bizdev — <b data-draw="stPct" data-cat="amelio_bizdev" data-source="sprint_type_temps">—</b></div>
+              <div class="st-src-from">Source : Utilisateurs finaux ou bizdev · label Amelio Bizdev</div>
+            </div>
+            <div class="st-src" id="st-t-src-ux-pm">
+              <div class="st-src-name">UX · PM / PO — <b data-draw="stPct" data-cat="epics_ac" data-source="sprint_type_temps">—</b></div>
+              <div class="st-src-from">Source : Suggestions, discovery, tests &amp; contraintes extérieures · tickets d'une epic Amélioration continue</div>
+            </div>
+          </div>
+          <div class="st-card" id="st-t-dev" style="--st-c: #8b4cf6">
+            <div class="st-head">Tâches Tech — <b data-draw="stPct" data-cat="tech" data-source="sprint_type_temps">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="tech" data-source="sprint_type_temps"></div>
+            <div class="st-meta">coef. <span data-draw="stCoefText" data-cat="tech">—</span> · ≈ <span data-draw="stPer" data-cat="tech" data-source="sprint_type_temps">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="tech" data-source="sprint_type_temps">—</span></div>
+          </div>
+          <div class="st-card" id="st-t-bugs" style="--st-c: #fb9a4b">
+            <div class="st-head">Bugs — <b data-draw="stPct" data-cat="bug" data-source="sprint_type_temps">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="bug" data-source="sprint_type_temps"></div>
+            <div class="st-meta">coef. <span data-draw="stCoefText" data-cat="bug">—</span> · ≈ <span data-draw="stPer" data-cat="bug" data-source="sprint_type_temps">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="bug" data-source="sprint_type_temps">—</span></div>
+          </div>
+          <div class="st-card" id="st-t-securite" style="--st-c: #f2542d">
+            <div class="st-head">Sécurité — <b data-draw="stPct" data-cat="securite" data-source="sprint_type_temps">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="securite" data-source="sprint_type_temps"></div>
+            <div class="st-meta">coef. <span data-draw="stCoefText" data-cat="securite">—</span> · ≈ <span data-draw="stPer" data-cat="securite" data-source="sprint_type_temps">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="securite" data-source="sprint_type_temps">—</span></div>
+          </div>
+        </div>
+        <p class="st-foot">Part du temps = somme des coefficients des tickets du type ÷ somme des coefficients de tous les tickets. Les imprévus (label INTRUSION) ne sont pas présentés à part : chaque imprévu compte dans son type. Les tickets sans type reconnu comptent avec un coefficient de <span data-draw="stCoefText" data-cat="autre">—</span>.</p>
+      </div>
+    </section>
+
+    <section class="st-board" id="sprint-type">
+      <h2 class="st-title">À quoi ressemble un sprint type ?</h2>
+      <p class="st-sub">Composition moyenne des <b data-draw="stText" data-k="nb_sprints">—</b> derniers sprints terminés, du <span data-draw="stText" data-k="premier">—</span> au <span data-draw="stText" data-k="dernier">—</span> : <b data-draw="stText" data-k="tickets_par_sprint">—</b> tickets par sprint en moyenne. Le repère sur chaque barre marque la cible de la politique de remplissage.</p>
+
+      <div class="st-zone">
+        <h3>Répartition par nombre de tickets</h3>
+        <div class="st-layout">
+          <div class="st-card" id="st-roadmap" style="--st-c: #5ed17a">
+            <div class="st-head">Roadmap — <b data-draw="stPct" data-cat="roadmap">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="roadmap"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="roadmap">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="roadmap">—</span></div>
+          </div>
+          <div class="st-card" id="st-amelioration-continue" style="--st-c: #3aa6f2">
+            <div class="st-head">Amélioration continue — <b data-draw="stPct" data-cat="amelioration_continue">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="amelioration_continue"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="amelioration_continue">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="amelioration_continue">—</span></div>
+          </div>
+          <div class="st-branch" id="st-sources">
+            <div class="st-src" id="st-src-amelio">
+              <div class="st-src-name">Amélio bizdev — <b data-draw="stPct" data-cat="amelio_bizdev">—</b></div>
+              <div class="st-src-from">Source : Utilisateurs finaux ou bizdev · label Amelio Bizdev</div>
+            </div>
+            <div class="st-src" id="st-src-ux-pm">
+              <div class="st-src-name">UX · PM / PO — <b data-draw="stPct" data-cat="epics_ac">—</b></div>
+              <div class="st-src-from">Source : Suggestions, discovery, tests &amp; contraintes extérieures · tickets d'une epic Amélioration continue</div>
+            </div>
+          </div>
+          <div class="st-card" id="st-dev" style="--st-c: #8b4cf6">
+            <div class="st-head">Tâches Tech — <b data-draw="stPct" data-cat="tech">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="tech"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="tech">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="tech">—</span></div>
+          </div>
+          <div class="st-card" id="st-bugs" style="--st-c: #fb9a4b">
+            <div class="st-head">Bugs — <b data-draw="stPct" data-cat="bug">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="bug"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="bug">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="bug">—</span></div>
+          </div>
+          <div class="st-card" id="st-securite" style="--st-c: #f2542d">
+            <div class="st-head">Sécurité — <b data-draw="stPct" data-cat="securite">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="securite"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="securite">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="securite">—</span></div>
+          </div>
+          <div class="st-card" id="st-imprevus" style="--st-c: #fdc83a">
+            <div class="st-head">Imprévus — <b data-draw="stPct" data-cat="imprevus">—</b></div>
+            <div class="st-track" data-draw="stBar" data-cat="imprevus"></div>
+            <div class="st-meta">≈ <span data-draw="stPer" data-cat="imprevus">—</span> tickets par sprint · <span data-draw="stGoal" data-cat="imprevus">—</span></div>
+          </div>
+        </div>
+        <p class="st-foot">Chaque ticket compte dans un seul type, sauf les imprévus (label INTRUSION), qui recoupent les autres types et ne s'ajoutent donc pas aux 100 %. <span data-draw="stOther"></span></p>
+      </div>
+    </section>
+
+    <details class="sd-card" id="sprint-type-definitions">
+      <summary>Comment les tickets sont classés</summary>
+      <dl>
+        <dt>Sécurité</dt><dd>Ticket de type Security.</dd>
+        <dt>Tâches Tech</dt><dd>Label TECH (hors Security).</dd>
+        <dt>Amélio bizdev</dt><dd>Label Amelio Bizdev (hors Security et TECH).</dd>
+        <dt>UX · PM / PO</dt><dd>Ticket rattaché à une epic du projet IF Epics dont le titre contient « Amélioration continue », sans les labels précédents.</dd>
+        <dt>Roadmap</dt><dd>Type Feature ou Task, hors catégories précédentes.</dd>
+        <dt>Bugs</dt><dd>Type Bug, hors catégories précédentes.</dd>
+        <dt>Imprévus</dt><dd>Label INTRUSION, quel que soit le type.</dd>
+        <dt>Sprint d'un ticket</dt><dd>Celui de son champ Sprint : un ticket reporté compte dans le dernier sprint où il a été placé.</dd>
+      </dl>
+    </details>
+  </div>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "jour": "2026-12-01",
+   "perimetre": 46,
+   "faits": 0,
+   "restants": 46,
+   "ideal": 46.0
+  },
+  {
+   "jour": "2026-12-02",
+   "perimetre": 47,
+   "faits": 9,
+   "restants": 38,
+   "ideal": 42.5
+  },
+  {
+   "jour": "2026-12-03",
+   "perimetre": 49,
+   "faits": 9,
+   "restants": 40,
+   "ideal": 38.9
+  },
+  {
+   "jour": "2026-12-04",
+   "perimetre": 49,
+   "faits": 9,
+   "restants": 40,
+   "ideal": 35.4
+  },
+  {
+   "jour": "2026-12-05",
+   "perimetre": 49,
+   "faits": 9,
+   "restants": 40,
+   "ideal": 31.8
+  },
+  {
+   "jour": "2026-12-06",
+   "perimetre": 49,
+   "faits": 9,
+   "restants": 40,
+   "ideal": 28.3
+  },
+  {
+   "jour": "2026-12-07",
+   "perimetre": 51,
+   "faits": 9,
+   "restants": 42,
+   "ideal": 24.8
+  },
+  {
+   "jour": "2026-12-08",
+   "perimetre": 52,
+   "faits": 19,
+   "restants": 33,
+   "ideal": 21.2
+  },
+  {
+   "jour": "2026-12-09",
+   "perimetre": 56,
+   "faits": 19,
+   "restants": 37,
+   "ideal": 17.7
+  },
+  {
+   "jour": "2026-12-10",
+   "perimetre": 56,
+   "faits": 19,
+   "restants": 37,
+   "ideal": 14.2
+  },
+  {
+   "jour": "2026-12-11",
+   "perimetre": null,
+   "faits": null,
+   "restants": null,
+   "ideal": 10.6
+  },
+  {
+   "jour": "2026-12-12",
+   "perimetre": null,
+   "faits": null,
+   "restants": null,
+   "ideal": 7.1
+  },
+  {
+   "jour": "2026-12-13",
+   "perimetre": null,
+   "faits": null,
+   "restants": null,
+   "ideal": 3.5
+  },
+  {
+   "jour": "2026-12-14",
+   "perimetre": null,
+   "faits": null,
+   "restants": null,
+   "ideal": 0.0
+  }
+ ],
+ "meta": [
+  {
+   "label": "build.py",
+   "value": "import json, sys, datetime as dt\nfrom pathlib import Path\n\nitems = json.load(open(sys.argv[1]))\ntimelines = json.load(open(sys.argv[2]))\niterations = json.load(open(sys.argv[3]))\nout_dir = Path(sys.argv[4])\ntoday = dt.date.fromisoformat(sys.argv[5])\nSOURCE_CODE = Path(__file__).read_text()\n\nDONE = {\"En production\", \"Monitoring Déploiement\"}\nMID_SPRINT_LABELS = {\"INTRUSION\", \"BONUS\"}\n\ndef ts(s): return dt.datetime.fromisoformat(s.replace(\"Z\", \"+00:00\"))\n\ndef launch_cutoff(start):\n    return dt.datetime.combine(start + dt.timedelta(days=1), dt.time(), dt.timezone.utc)\n\ndef history(number):\n    return timelines.get(str(number), [])\n\ndef added_to_project_at(events):\n    adds = [ts(e[\"createdAt\"]) for e in events if e[\"__typename\"] == \"AddedToProjectV2Event\" and e[\"project\"][\"number\"] == 1]\n    return min(adds) if adds else None\n\ndef mid_sprint_label_at(events, cutoff):\n    times = [ts(e[\"createdAt\"]) for e in events\n             if e[\"__typename\"] == \"LabeledEvent\" and e[\"label\"][\"name\"] in MID_SPRINT_LABELS and ts(e[\"createdAt\"]) >= cutoff]\n    return min(times) if times else None\n\ndef done_at(events, status, status_updated_at):\n    if status not in DONE: return None\n    moves = [ts(e[\"createdAt\"]) for e in events\n             if e[\"__typename\"] == \"ProjectV2ItemStatusChangedEvent\" and e[\"project\"][\"number\"] == 1 and e[\"status\"] in DONE and e[\"previousStatus\"] not in DONE]\n    if moves: return max(moves)\n    return ts(status_updated_at) if status_updated_at else None\n\ndef ticket_rows(sprint):\n    start = dt.date.fromisoformat(sprint[\"startDate\"])\n    cutoff = launch_cutoff(start)\n    rows = []\n    for it in items:\n        if not it.get(\"sprint\") or it[\"sprint\"][\"iterationId\"] != sprint[\"id\"] or it[\"type\"] != \"ISSUE\": continue\n        c = it[\"content\"]; ev = history(c[\"number\"])\n        labels = [l[\"name\"] for l in c[\"labels\"][\"nodes\"]]\n        added = added_to_project_at(ev) or ts(it[\"createdAt\"])\n        label_at = mid_sprint_label_at(ev, cutoff)\n        at_launch = added < cutoff and label_at is None\n        entered_day = start if at_launch else max((label_at or added).date(), start)\n        status = (it.get(\"status\") or {}).get(\"name\") or \"Sans statut\"\n        finished = done_at(ev, status, (it.get(\"status\") or {}).get(\"updatedAt\"))\n        rows.append({\n            \"sprint\": sprint[\"title\"], \"debut_sprint\": sprint[\"startDate\"],\n            \"fin_sprint\": (start + dt.timedelta(days=sprint[\"duration\"] - 1)).isoformat(), \"numero\": c[\"number\"], \"titre\": c[\"title\"], \"url\": c[\"url\"],\n            \"statut\": status, \"equipe\": (it.get(\"team\") or {}).get(\"name\") or \"Sans équipe\",\n            \"type\": (c.get(\"issueType\") or {}).get(\"name\") or \"Sans type\",\n            \"intrusion\": int(\"INTRUSION\" in labels), \"sprint_goal\": int(\"Sprint Goal\" in labels),\n            \"bonus\": int(\"BONUS\" in labels), \"bug\": int(((c.get(\"issueType\") or {}).get(\"name\") or \"\") == \"Bug\"),\n            \"marqueurs\": \", \".join(l for l in [\"Sprint Goal\", \"INTRUSION\", \"BONUS\"] if l in labels),\n            \"fait\": int(status in DONE), \"au_lancement\": int(at_launch),\n            \"entre_le\": entered_day.isoformat(), \"fait_le\": finished.date().isoformat() if finished else None,\n        })\n    return rows\n\ndef burndown(sprint, rows):\n    start = dt.date.fromisoformat(sprint[\"startDate\"]); n = sprint[\"duration\"]\n    initial = sum(r[\"au_lancement\"] for r in rows)\n    out = []\n    for d in range(n):\n        day = start + dt.timedelta(days=d)\n        iso = day.isoformat()\n        ideal = round(initial * (1 - d / (n - 1)), 1)\n        if day > today:\n            out.append({\"jour\": iso, \"perimetre\": None, \"faits\": None, \"restants\": None, \"ideal\": ideal}); continue\n        scope = sum(1 for r in rows if r[\"entre_le\"] <= iso)\n        done = sum(1 for r in rows if r[\"fait_le\"] and r[\"fait_le\"] <= iso)\n        out.append({\"jour\": iso, \"perimetre\": scope, \"faits\": done, \"restants\": scope - done, \"ideal\": ideal})\n    return out\n\ndef meta(inputs):\n    return [{\"label\": \"build.py\", \"value\": SOURCE_CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Entrées\", \"value\": inputs},\n            {\"label\": \"Fait\", \"value\": \"Statut « En production » ou « Monitoring Déploiement »\"},\n            {\"label\": \"Ajouté au lancement\", \"value\": \"Ticket déjà dans le projet à la fin du 1er jour du sprint et sans label INTRUSION ni BONUS posé après ce jour (l'historique GitHub ne date pas les changements de sprint)\"}]\n\nall_its = sorted(iterations[\"active\"] + iterations[\"done\"], key=lambda i: i[\"startDate\"])\ncurrent = next(i for i in all_its if dt.date.fromisoformat(i[\"startDate\"]) <= today < dt.date.fromisoformat(i[\"startDate\"]) + dt.timedelta(days=i[\"duration\"]))\npast = [i for i in all_its if dt.date.fromisoformat(i[\"startDate\"]) + dt.timedelta(days=i[\"duration\"]) <= today][-5:]\n\nsrc = \"GitHub Project « Immersion Facilitée » (n°1), lu avec gh api graphql : items, champ Sprint, Status, Team, labels, type, et historique des tickets\"\ncur_rows = ticket_rows(current)\nend = dt.date.fromisoformat(current[\"startDate\"]) + dt.timedelta(days=current[\"duration\"] - 1)\njson.dump({\"rows\": cur_rows, \"meta\": meta(src) + [{\"label\": \"Sprint\", \"value\": f'{current[\"title\"]} : {current[\"startDate\"]} → {end.isoformat()}'}]},\n          open(out_dir / \"sprint_en_cours.json\", \"w\"), ensure_ascii=False, indent=1)\njson.dump({\"rows\": burndown(current, cur_rows), \"meta\": meta(src) + [{\"label\": \"Périmètre\", \"value\": \"Tickets comptés à partir du jour où ils entrent dans le sprint (lancement, ajout au projet ou label INTRUSION/BONUS)\"}]},\n          open(out_dir / \"burndown.json\", \"w\"), ensure_ascii=False, indent=1)\n\nhist = []\nfor sp in past:\n    rows = ticket_rows(sp)\n    for team in sorted({r[\"equipe\"] for r in rows}):\n        tr = [r for r in rows if r[\"equipe\"] == team]\n        hist.append({\"sprint\": sp[\"title\"], \"debut\": sp[\"startDate\"], \"equipe\": team, \"tickets\": len(tr),\n                     \"faits\": sum(r[\"fait\"] for r in tr), \"au_lancement\": sum(r[\"au_lancement\"] for r in tr),\n                     \"ajoutes_en_cours\": sum(1 - r[\"au_lancement\"] for r in tr)})\njson.dump({\"rows\": hist, \"meta\": meta(src) + [{\"label\": \"Limite\", \"value\": \"Un ticket non terminé et reporté au sprint suivant porte le sprint suivant : il n'est compté que dans ce dernier\"}]},\n          open(out_dir / \"historique.json\", \"w\"), ensure_ascii=False, indent=1)\nprint(current[\"title\"], len(cur_rows), [s[\"title\"] for s in past])\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Entrées",
+   "value": "GitHub Project « Immersion Facilitée » (n°1), lu avec gh api graphql : items, champ Sprint, Status, Team, labels, type, et historique des tickets"
+  },
+  {
+   "label": "Fait",
+   "value": "Statut « En production » ou « Monitoring Déploiement »"
+  },
+  {
+   "label": "Ajouté au lancement",
+   "value": "Ticket déjà dans le projet à la fin du 1er jour du sprint et sans label INTRUSION ni BONUS posé après ce jour (l'historique GitHub ne date pas les changements de sprint)"
+  },
+  {
+   "label": "Périmètre",
+   "value": "Tickets comptés à partir du jour où ils entrent dans le sprint (lancement, ajout au projet ou label INTRUSION/BONUS)"
+  }
+ ]
+}
