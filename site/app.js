@@ -14,8 +14,8 @@ window.stGoals = {
 window.stCoefs = {
   roadmap: 2,
   amelioration_continue: 1,
-  tech: 0.8,
-  bug: 0.5,
+  tech: 0.5,
+  bug: 1,
   securite: 1,
   autre: 1,
 };
