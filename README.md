@@ -2,7 +2,7 @@
 
 Page statique publiée sur GitHub Pages : avancement du sprint en cours, historique des sprints, suivi Amelio Bizdev et répartition d'un sprint type (en nombre de tickets et en temps estimé).
 
-Les données viennent du projet GitHub « Immersion Facilitée » (n°1) et du projet « IF Epics » (n°2). Elles sont régénérées chaque jour ouvré vers 8h50 (heure de Paris, en hiver) par la GitHub Action `.github/workflows/deploy.yml`, puis la page est republiée.
+Les données viennent du projet GitHub « Immersion Facilitée » (n°1) et du projet « IF Epics » (n°2). Elles sont régénérées chaque jour ouvré à 8h30 (heure de Paris, été comme hiver ; GitHub peut décaler le lancement de quelques minutes) par la GitHub Action `.github/workflows/deploy.yml`, puis la page est republiée.
 
 ## Mise en place (une fois)
 

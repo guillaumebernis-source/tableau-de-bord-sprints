@@ -2,7 +2,10 @@ name: Mise à jour et publication du tableau de bord
 
 on:
   schedule:
-    - cron: "50 7 * * 1-5"   # 8h50 à Paris en hiver (UTC+1), 9h50 en été
+    # Deux horaires UTC pour viser 8h30 à Paris toute l'année :
+    # le job « horaire » ne garde que celui qui correspond à l'heure légale du jour.
+    - cron: "30 6 * * 1-5"   # 8h30 à Paris en été (UTC+2)
+    - cron: "30 7 * * 1-5"   # 8h30 à Paris en hiver (UTC+1)
   workflow_dispatch:
   push:
     branches: [main]
@@ -17,14 +20,34 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  horaire:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          RUN=true
+          if [ "$EVENT" = "schedule" ]; then
+            OFF=$(TZ=Europe/Paris date +%z)
+            if [ "$OFF" = "+0200" ] && [ "$SCHED" != "30 6 * * 1-5" ]; then RUN=false; fi
+            if [ "$OFF" = "+0100" ] && [ "$SCHED" != "30 7 * * 1-5" ]; then RUN=false; fi
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+
   build-deploy:
+    needs: horaire
+    if: needs.horaire.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Régénérer les données depuis le projet GitHub
@@ -36,9 +59,9 @@ jobs:
           else
             echo "::warning::Secret GH_PAT absent : publication des données déjà présentes dans le dépôt."
           fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
