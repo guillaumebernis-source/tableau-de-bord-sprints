@@ -1,6 +1,6 @@
 // ---- Réglages modifiables -------------------------------------------------
 
-// Cibles de la politique de remplissage, en % (repère sur les barres de l'onglet « Année en cours »).
+// Cibles de la politique de remplissage, en % (repère sur les barres de l'onglet « Constitution sprint »).
 window.stGoals = {
   roadmap: { min: 40, max: 40 },
   amelioration_continue: { min: 20, max: 20 },
@@ -535,7 +535,7 @@ dash.draw('amelioTable', (tbody) => {
   });
 });
 
-// ---- Année en cours : sprint type ------------------------------------------
+// ---- Constitution sprint : sprint type ------------------------------------
 
 dash.calc('sprint_type_total', {
   inputs: ['sprint_type'],

@@ -17,7 +17,7 @@ Onglet **Actions** → *Mise à jour et publication du tableau de bord* → **Ru
 
 Dans `site/app.js`, en haut du fichier :
 
-- `stCoefs` : coefficients d'effort par type de ticket (vue « temps » de l'onglet Année en cours) ;
+- `stCoefs` : coefficients d'effort par type de ticket (vue « temps » de l'onglet Constitution sprint) ;
 - `stGoals` : cibles de la politique de remplissage, en %.
 
 Un commit sur `main` republie la page.
